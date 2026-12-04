@@ -1,0 +1,14 @@
+# Lokale Entwicklung: `docker compose up` und dann http://localhost:4000 öffnen.
+services:
+  web:
+    image: ruby:3.3
+    working_dir: /srv/jekyll
+    command: sh -c "bundle config set --global path /bundle && bundle install && bundle exec jekyll serve --host 0.0.0.0 --force_polling --destination /tmp/_site"
+    ports:
+      - "4000:4000"
+    volumes:
+      - .:/srv/jekyll
+      - bundle:/bundle
+
+volumes:
+  bundle:
