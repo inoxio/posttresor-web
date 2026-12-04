@@ -19,7 +19,7 @@ example:
   total: "50,00"
 
 # Pakete: Preis je Postfach und Monat. Der Stufenpreis gilt für alle Postfächer des Kunden
-# (z. B. 19 Postfächer in Start = 85,50 EUR, 20 Postfächer in Business = 70,00 EUR).
+# (z. B. 19 Postfächer in Start = 85,50 EUR, 20 Postfächer in Team = 70,00 EUR).
 plans:
   - id: one
     name: Start
@@ -27,11 +27,11 @@ plans:
     to: 19
     price: "4,50"
   - id: two
-    name: Business
+    name: Team
     from: 20
     to: 99
     price: "3,50"
   - id: three
-    name: Enterprise
+    name: Company
     from: 100
     price: "2,50"
