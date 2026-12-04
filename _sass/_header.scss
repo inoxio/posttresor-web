@@ -1,14 +1,15 @@
 header {
+  position: relative;
   padding: 1.2em 2em;
   display: flex;
   align-items: center;
+  flex-wrap: wrap;
   max-width: $page_width;
   margin: 0 auto;
 
   @include breakpoint(mobileonly) {
-    display: block;
-    padding: 1em;
-    text-align: center;
+    padding: 0.8em 1em;
+    justify-content: space-between;
   }
 
   h1 {
@@ -26,9 +27,10 @@ header {
     }
 
     @include breakpoint(mobileonly) {
-      font-size: 36px;
+      font-size: 32px;
       img {
-        width: 46px;
+        width: 42px;
+        margin-right: 8px;
       }
     }
 
@@ -37,13 +39,95 @@ header {
     }
   }
 
+  // Handy-Menü: Checkbox + Label, funktioniert ohne JavaScript
+  .nav-toggle {
+    position: absolute;
+    right: 1em;
+    top: 1em;
+    width: 48px;
+    height: 48px;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+    z-index: 2;
+    display: none;
+
+    @include breakpoint(mobileonly) {
+      display: block;
+    }
+  }
+
+  .nav-burger {
+    display: none;
+    flex: 0 0 auto;
+    width: 48px;
+    height: 48px;
+    position: relative;
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 10px;
+
+    @include breakpoint(mobileonly) {
+      display: block;
+    }
+
+    span,
+    span:before,
+    span:after {
+      position: absolute;
+      left: 12px;
+      width: 22px;
+      height: 2px;
+      border-radius: 2px;
+      background: white;
+      transition: transform 0.2s, top 0.2s, background-color 0.2s;
+    }
+    span {
+      top: 22px;
+    }
+    span:before,
+    span:after {
+      content: "";
+      left: 0;
+    }
+    span:before {
+      top: -7px;
+    }
+    span:after {
+      top: 7px;
+    }
+  }
+
+  .nav-toggle:focus-visible + .nav-burger {
+    outline: 3px solid $highlight_color;
+    outline-offset: 3px;
+  }
+
+  // Menü offen: Hamburger wird zum X
+  .nav-toggle:checked + .nav-burger {
+    span {
+      background: transparent;
+    }
+    span:before {
+      top: 0;
+      transform: rotate(45deg);
+    }
+    span:after {
+      top: 0;
+      transform: rotate(-45deg);
+    }
+  }
+
   nav {
     flex: 1 1 auto;
     text-align: right;
 
     @include breakpoint(mobileonly) {
-      text-align: center;
-      margin-top: 0.5em;
+      display: none;
+      flex: 1 0 100%;
+      margin-top: 0.8em;
+      text-align: left;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+      padding-top: 0.4em;
     }
 
     ul {
@@ -51,9 +135,17 @@ header {
       margin: 0;
       padding: 0;
 
+      @include breakpoint(mobileonly) {
+        display: block;
+      }
+
       li {
         display: inline-block;
         list-style: none;
+
+        @include breakpoint(mobileonly) {
+          display: block;
+        }
 
         a {
           position: relative;
@@ -91,17 +183,72 @@ header {
           }
 
           @include breakpoint(mobileonly) {
-            font-size: 13px;
-            letter-spacing: 0.08em;
+            display: block;
             margin: 0;
-            padding: 0.5em 0.6em;
+            padding: 0.9em 0.2em;
+            font-size: 17px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.12);
             &:after {
-              left: 0.6em;
-              right: 0.6em;
+              display: none;
             }
           }
         }
+
+        // Sprachumschalter: als kleine Pille abgesetzt
+        &.lang a {
+          margin-left: 0.8em;
+          padding: 0.3em 0.75em;
+          font-size: 14px;
+          border: 1px solid rgba(255, 255, 255, 0.5);
+          border-radius: 999px;
+
+          &:after {
+            display: none;
+          }
+          &:hover,
+          &:focus-visible {
+            background: rgba(255, 255, 255, 0.15);
+            border-color: white;
+          }
+
+          @include breakpoint(mobileonly) {
+            display: inline-block;
+            margin: 0.9em 0 0.4em;
+            padding: 0.4em 1em;
+            font-size: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.5);
+          }
+        }
       }
+    }
+  }
+
+  // Tablet im Hochformat: etwas kompakter, damit das Menü neben dem Logo bleibt
+  @media (min-width: 641px) and (max-width: 900px) {
+    padding: 1em 1.2em;
+
+    h1 {
+      font-size: 36px;
+      img {
+        width: 46px;
+      }
+    }
+
+    nav ul li a {
+      padding: 0.5em 0.55em;
+      font-size: 14px;
+      letter-spacing: 0.08em;
+      &:after {
+        left: 0.55em;
+        right: 0.55em;
+      }
+    }
+  }
+
+  // Menü auf dem Handy per Checkbox aufklappen
+  .nav-toggle:checked ~ nav {
+    @include breakpoint(mobileonly) {
+      display: block;
     }
   }
 

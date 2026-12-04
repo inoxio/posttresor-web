@@ -29,11 +29,17 @@ html {
   box-sizing: border-box;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 body {
   font-family: "Titillium Web", "Helvetica", sans-serif;
   font-weight: 300;
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  overflow-x: hidden; // Sicherheitsnetz gegen seitliches Wackeln auf dem Handy
   padding: 0;
   margin: 0;
   color: $black_color;
@@ -74,7 +80,8 @@ main {
       @content;
     }
   } @else if $point == mobileonly {
-    @media (max-width: 400px) {
+    // Handys (auch große wie 430px) und kleine Tablets im Hochformat
+    @media (max-width: 640px) {
       @content;
     }
   }
