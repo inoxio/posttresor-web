@@ -28,8 +28,14 @@ VOLUME_MODE="${VOLUME_MODE:-size}"   # size | used
 count_archive() {
   # Archiv konfiguriert, aber noch kein Index-Ordner = es wurde noch nichts archiviert
   if [ ! -d "$INDEX_DIR/$1" ]; then echo 0; echo "# Hinweis: ein Archiv ohne Index-Ordner, zählt als 0" >&2; return; fi
+  # Das Secret kommt über eine temporäre .netrc (printf ist eine Shell-Builtin) und steht damit
+  # nie in der Prozessliste (ps) des Hosts, anders als bei wget --password.
   docker exec -e ARCHIVE="$1" -e REST_USER="$REST_USER" "$CONTAINER" sh -c '
-    wget -qO- --timeout=60 --auth-no-challenge --user "$REST_USER" --password "$(cat /etc/benno/rest.secret)" \
+    umask 077
+    d="$(mktemp -d)"
+    trap "rm -rf \"$d\"" EXIT
+    printf "machine localhost login %s password %s\n" "$REST_USER" "$(cat /etc/benno/rest.secret)" > "$d/.netrc"
+    HOME="$d" wget -qO- --timeout=60 --auth-no-challenge \
          --post-data "archive=${ARCHIVE}&query=*:*&filterQuery=(*)&start=0&limit=1" \
          http://localhost:21080/search/' \
   | python3 -c 'import sys,json; print(int(json.load(sys.stdin)["found"]))'
