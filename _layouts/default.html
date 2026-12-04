@@ -17,5 +17,10 @@
     <main>{{ content }}</main>
 
     {%- include footer.html -%}
+
+    {%- if jekyll.environment == "production" %}
+    <script defer src="https://stats.inoxio.de/script.js" data-website-id="6cd56319-1f2f-4bda-a2dd-73eda5ff82d0" data-domains="posttresor.de,www.posttresor.de" data-do-not-track="true"></script>
+    <script defer src="{{ '/assets/tracking.js' | relative_url }}"></script>
+    {%- endif %}
   </body>
 </html>
