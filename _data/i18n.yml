@@ -17,6 +17,8 @@ de:
     mailboxes: Postfächer
     from_n: "ab [n] Postfächern"
     range_n: "[from] bis [to] Postfächer"
+    reseller_text: Für Reseller gelten besondere Konditionen.
+    reseller_link: Sprechen Sie uns an.
     rules_heading: Für alle Pakete
     term_title: Laufzeit
     term_text: "Alle Pakete haben eine Vertragslaufzeit von <strong>[months]&nbsp;Monaten</strong>."
@@ -69,6 +71,8 @@ en:
     mailboxes: mailboxes
     from_n: "from [n] mailboxes"
     range_n: "[from] to [to] mailboxes"
+    reseller_text: Special terms apply to resellers.
+    reseller_link: Get in touch.
     rules_heading: For all plans
     term_title: Contract term
     term_text: "All plans have a contract term of <strong>[months]&nbsp;months</strong>."
