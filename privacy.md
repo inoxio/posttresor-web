@@ -34,9 +34,15 @@ Diese Internetseite wird über den Dienst GitHub Pages der GitHub, Inc., 88 Coli
 
 Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO. Unser berechtigtes Interesse liegt in einer sicheren, zuverlässigen und effizienten Bereitstellung unserer Internetseite. Dabei kann es zu einer Übermittlung personenbezogener Daten in die USA kommen. GitHub stützt die Einhaltung des europäischen Datenschutzniveaus auf geeignete Garantien, insbesondere Standardvertragsklauseln und das EU-US Data Privacy Framework. Weitere Informationen finden Sie in der [Datenschutzerklärung von GitHub](https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement).
 
-## 3. Cookies, Tracking und Inhalte Dritter
+## 3. Reichweitenmessung, Cookies und Inhalte Dritter
 
-Diese Internetseite setzt keine Cookies und verwendet keine Analyse- oder Trackingdienste. Schriftarten, Icons und Skripte werden von unserem eigenen Server ausgeliefert, es werden keine Inhalte von Servern Dritter nachgeladen.
+Diese Internetseite setzt keine Cookies. Zur Verbesserung unseres Angebots messen wir die Nutzung der Seite mit der Software Umami, die wir selbst betreiben. Das Analyse-Script wird von unserer Domain stats.inoxio.de geladen, die Daten werden auf einem von uns betriebenen Server in Frankfurt am Main (Rechenzentrum von Amazon Web Services) gespeichert und nicht an Dritte weitergegeben.
+
+Erfasst werden die aufgerufene Seite, die Herkunftsseite (Referrer), die Sprache, Bildschirmgröße, Browser, Betriebssystem, das ungefähre Herkunftsland sowie die Information, welche Abschnitte einer Seite Sie sich angesehen haben. Ihre IP-Adresse wird dabei nicht gespeichert. Es wird ein anonymer Wert gebildet, der Sie nicht identifiziert und aus dem wir Sie nicht wiedererkennen. Wir führen die Daten nicht mit anderen Daten zusammen und nutzen sie nur in ausgewerteter Form.
+
+Rechtsgrundlage ist Art. 6 Abs. 1 lit. f DS-GVO. Unser berechtigtes Interesse liegt in der statistischen Auswertung, um die Seite verständlicher und nützlicher zu gestalten. Sie können der Messung widersprechen, indem Sie in Ihrem Browser die Einstellung „Do Not Track“ aktivieren; dann erfolgt keine Messung. Alternativ genügt eine formlose Nachricht an die oben genannte Adresse.
+
+Schriftarten und Icons werden von unserem eigenen Server ausgeliefert, es werden keine Inhalte von Servern Dritter nachgeladen.
 
 Die Links zu Twitter und Facebook im Kontaktbereich sind einfache Verweise. Erst wenn Sie darauf klicken, verlassen Sie unsere Seite und es gelten die Datenschutzbestimmungen des jeweiligen Anbieters.
 

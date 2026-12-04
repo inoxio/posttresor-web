@@ -35,9 +35,15 @@ This website is provided via the GitHub Pages service of GitHub, Inc., 88 Colin 
 
 The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in providing our website securely, reliably and efficiently. Personal data may be transferred to the USA in the process. GitHub relies on appropriate safeguards to ensure a European level of data protection, in particular standard contractual clauses and the EU-US Data Privacy Framework. For more information, see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
-## 3. Cookies, tracking and third-party content
+## 3. Audience measurement, cookies and third-party content
 
-This website does not use cookies and does not use any analytics or tracking services. Fonts, icons and scripts are delivered from our own server; no content is loaded from third-party servers.
+This website does not set any cookies. To improve our offering, we measure how the website is used with the software Umami, which we operate ourselves. The analytics script is loaded from our domain stats.inoxio.de; the data is stored on a server we operate in Frankfurt am Main (Amazon Web Services data centre) and is not passed on to third parties.
+
+We record the page visited, the referring page (referrer), language, screen size, browser, operating system, the approximate country of origin, and which sections of a page you have looked at. Your IP address is not stored. An anonymous value is generated that does not identify you and that we cannot use to recognise you. We do not combine the data with other data and only use it in aggregated form.
+
+The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in statistical analysis in order to make the website clearer and more useful. You can object to the measurement by enabling the "Do Not Track" setting in your browser, in which case no measurement takes place. Alternatively, an informal message to the address above is sufficient.
+
+Fonts and icons are delivered from our own server; no content is loaded from third-party servers.
 
 The links to Twitter and Facebook in the contact section are simple links. Only when you click on them do you leave our website, and the privacy policy of the respective provider applies.
 
