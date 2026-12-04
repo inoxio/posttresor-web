@@ -1,38 +1,67 @@
 {%- assign t = site.data.i18n[page.lang] -%}
 {%- assign p = t.plans -%}
+{%- assign d = site.data.plans -%}
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- comment -%} Zahlen aus plans.yml; im Englischen Dezimalpunkt statt Komma {%- endcomment -%}
+{%- assign block_price = d.storage.block_price -%}
+{%- assign unit = d.plans[0].price -%}
+{%- assign ex_mbt = d.example.mailbox_total -%}
+{%- assign ex_st = d.example.storage_total -%}
+{%- assign ex_tot = d.example.total -%}
+{%- if en -%}
+  {%- assign block_price = block_price | replace: ",", "." -%}
+  {%- assign unit = unit | replace: ",", "." -%}
+  {%- assign ex_mbt = ex_mbt | replace: ",", "." -%}
+  {%- assign ex_st = ex_st | replace: ",", "." -%}
+  {%- assign ex_tot = ex_tot | replace: ",", "." -%}
+{%- endif -%}
 <section class="plans">
   <h3><a name="prices">{{ p.heading }}</a></h3>
   {% include {{ page.lang }}/plans_intro.html %}
   <ul>
-    {%- for plan in site.data.plans %}
-    {%- if page.lang == "en" -%}
-      {%- assign price = plan.price | replace: ",", "." -%}
-      {%- assign extra = "EUR 0." | append: plan.extra_ct -%}
+    {%- for plan in d.plans %}
+    {%- assign price = plan.price -%}
+    {%- if en -%}{%- assign price = price | replace: ",", "." -%}{%- endif -%}
+    {%- if plan.to -%}
+      {%- assign range = p.range_n | replace: "[from]", plan.from | replace: "[to]", plan.to -%}
     {%- else -%}
-      {%- assign price = plan.price -%}
-      {%- assign extra = plan.extra_ct | append: "ct" -%}
-    {%- endif -%}
-    {%- if plan.mailboxes == 1 -%}{%- assign mailbox = p.mailbox_one -%}{%- else -%}{%- assign mailbox = p.mailbox_many -%}{%- endif %}
+      {%- assign range = p.from_n | replace: "[n]", plan.from -%}
+    {%- endif %}
     <li class="plan {{ plan.id }}">
       <h4>{{ plan.name }}</h4>
       <div class="info price">
-        <span class="currency">EUR</span><span class="number">{{ price }}</span
-        ><span class="month">{{ p.month }}</span>
+        <span class="currency">EUR</span><span class="number">{{ price }}</span>
       </div>
-      <div class="info size">{{ p.from }}<span class="number">{{ plan.mailboxes }}</span>{{ mailbox }}</div>
-      <div class="info contract">
-        <span class="number">{{ plan.months }} {{ p.months }}</span>{{ p.term }}
-      </div>
-      <div class="info diskspace">
-        {{ p.archive_size }}
-        <div class="incl"><span class="number">{{ plan.included_gb }} GB</span>{{ p.included }}</div>
-        <div class="extra">
-          {{ p.each_extra }}<br /><span class="number">{{ extra }}</span>{{ p.month }}
-        </div>
-      </div>
+      <div class="info per">{{ p.per_mailbox }}</div>
+      <div class="info size">{{ range }}</div>
     </li>
     {%- endfor %}
   </ul>
+
+  <h5 class="rules-heading">{{ p.rules_heading }}</h5>
+  <div class="plan-rules">
+    <div class="rule">
+      <h4>{{ p.term_title }}</h4>
+      <p>{{ p.term_text | replace: "[months]", d.term_months }}</p>
+    </div>
+    <div class="rule">
+      <h4>{{ p.storage_title }}</h4>
+      <p>{{ p.storage_text | replace: "[gb]", d.storage.included_gb | replace: "[block]", d.storage.block_gb | replace: "[price]", block_price }}</p>
+    </div>
+    <div class="rule">
+      <h4>{{ p.best_title }}</h4>
+      <p>{{ p.best_text }}</p>
+    </div>
+    <div class="rule">
+      <h4>{{ p.request_title }}</h4>
+      <p>{{ p.request_text | replace: "[n]", d.on_request_from }}</p>
+    </div>
+  </div>
+
+  <p class="plan-example"><strong>{{ p.example_title }}:</strong>
+    {{ p.example_text | replace: "[mb]", d.example.mailboxes | replace: "[gb]", d.example.gb | replace: "[unit]", unit | replace: "[mbt]", ex_mbt | replace: "[blocks]", d.example.storage_blocks | replace: "[price]", block_price | replace: "[incl]", d.storage.included_gb | replace: "[st]", ex_st | replace: "[tot]", ex_tot }}
+  </p>
+
   <div class="exclmwst">{{ p.excl_vat }}</div>
   <div class="exclmwst">{{ p.business_only }}</div>
 </section>
