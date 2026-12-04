@@ -1,107 +1,38 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign p = t.plans -%}
 <section class="plans">
-  <h3><a name="prices">Preise</a></h3>
-  <p>
-    Der <span class="posttresor">Post<em>Tresor</em></span> hat ein denkbar
-    einfaches Preismodell: Sie zahlen pro archiviertem E-Mail-Konto. Der Preis
-    richtet sich dabei nach der Anzahl der archivierten Konten und sinkt je
-    größer die Menge der archivierten Postfächer. Jedes Paket besitzt ein
-    Inklusivkontingent an Speicherplatz für das gesamte Archiv. Es ist so
-    dimensioniert, dass Sie die erste Zeit ohne zusätzliche Kosten auskommen.
-  </p>
+  <h3><a name="prices">{{ p.heading }}</a></h3>
+  {% include {{ page.lang }}/plans_intro.html %}
   <ul>
-    <li class="plan one">
-      <h4>Nano</h4>
+    {%- for plan in site.data.plans %}
+    {%- if page.lang == "en" -%}
+      {%- assign price = plan.price | replace: ",", "." -%}
+      {%- assign extra = "EUR 0." | append: plan.extra_ct -%}
+    {%- else -%}
+      {%- assign price = plan.price -%}
+      {%- assign extra = plan.extra_ct | append: "ct" -%}
+    {%- endif -%}
+    {%- if plan.mailboxes == 1 -%}{%- assign mailbox = p.mailbox_one -%}{%- else -%}{%- assign mailbox = p.mailbox_many -%}{%- endif %}
+    <li class="plan {{ plan.id }}">
+      <h4>{{ plan.name }}</h4>
       <div class="info price">
-        <span class="currency">EUR</span><span class="number">7,00</span
-        ><span class="month">/Monat</span>
+        <span class="currency">EUR</span><span class="number">{{ price }}</span
+        ><span class="month">{{ p.month }}</span>
       </div>
-      <div class="info size">ab<span class="number">1</span>Postfach</div>
+      <div class="info size">{{ p.from }}<span class="number">{{ plan.mailboxes }}</span>{{ mailbox }}</div>
       <div class="info contract">
-        <span class="number">12 Monate</span>Vertragslaufzeit
+        <span class="number">{{ plan.months }} {{ p.months }}</span>{{ p.term }}
       </div>
       <div class="info diskspace">
-        Archivgröße:
-        <div class="incl"><span class="number">1 GB</span>inklusive</div>
+        {{ p.archive_size }}
+        <div class="incl"><span class="number">{{ plan.included_gb }} GB</span>{{ p.included }}</div>
         <div class="extra">
-          jedes weitere GB<br /><span class="number">80ct</span>/Monat
+          {{ p.each_extra }}<br /><span class="number">{{ extra }}</span>{{ p.month }}
         </div>
       </div>
     </li>
-    <li class="plan two">
-      <h4>Small</h4>
-      <div class="info price">
-        <span class="currency">EUR</span><span class="number">4,50</span
-        ><span class="month">/Monat</span>
-      </div>
-      <div class="info size">ab<span class="number">5</span>Postfächern</div>
-      <div class="info contract">
-        <span class="number">36 Monate</span>Vertragslaufzeit
-      </div>
-      <div class="info diskspace">
-        Archivgröße:
-        <div class="incl"><span class="number">3 GB</span>inklusive</div>
-        <div class="extra">
-          jedes weitere GB<br /><span class="number">80ct</span>/Monat
-        </div>
-      </div>
-    </li>
-    <li class="plan three">
-      <h4>Medium</h4>
-      <div class="info price">
-        <span class="currency">EUR</span><span class="number">3,50</span
-        ><span class="month">/Monat</span>
-      </div>
-      <div class="info size">ab<span class="number">20</span>Postfächern</div>
-      <div class="info contract">
-        <span class="number">36 Monate</span>Vertragslaufzeit
-      </div>
-      <div class="info diskspace">
-        Archivgröße:
-        <div class="incl"><span class="number">5 GB</span>inklusive</div>
-        <div class="extra">
-          jedes weitere GB<br /><span class="number">72ct</span>/Monat
-        </div>
-      </div>
-    </li>
-    <li class="plan four">
-      <h4>Large</h4>
-      <div class="info price">
-        <span class="currency">EUR</span><span class="number">2,50</span
-        ><span class="month">/Monat</span>
-      </div>
-      <div class="info size">ab<span class="number">100</span>Postfächern</div>
-      <div class="info contract">
-        <span class="number">60 Monate</span>Vertragslaufzeit
-      </div>
-      <div class="info diskspace">
-        Archivgröße:
-        <div class="incl"><span class="number">5 GB</span>inklusive</div>
-        <div class="extra">
-          jedes weitere GB<br /><span class="number">64ct</span>/Monat
-        </div>
-      </div>
-    </li>
-    <li class="plan five">
-      <h4>Enterprise</h4>
-      <div class="info price">
-        <span class="currency">EUR</span><span class="number">1,50</span
-        ><span class="month">/Monat</span>
-      </div>
-      <div class="info size">ab<span class="number">400</span>Postfächern</div>
-      <div class="info contract">
-        <span class="number">60 Monate</span>Vertragslaufzeit
-      </div>
-      <div class="info diskspace">
-        Archivgröße:
-        <div class="incl"><span class="number">10 GB</span>inklusive</div>
-        <div class="extra">
-          jedes weitere GB<br /><span class="number">56ct</span>/Monat
-        </div>
-      </div>
-    </li>
+    {%- endfor %}
   </ul>
-  <div class="exclmwst">alle Preise exkl. MwSt</div>
-  <div class="exclmwst">
-    Dieses Angebot richtet sich ausschließlich an gewerbliche Kunden.
-  </div>
+  <div class="exclmwst">{{ p.excl_vat }}</div>
+  <div class="exclmwst">{{ p.business_only }}</div>
 </section>

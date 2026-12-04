@@ -1,15 +1,29 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign other = "en" -%}
+{%- if page.lang == "en" -%}{%- assign other = "de" -%}{%- endif -%}
+{%- if page.ref -%}
+  {%- assign counterpart = site.pages | where: "ref", page.ref | where: "lang", other | first -%}
+{%- endif -%}
+{%- if counterpart -%}
+  {%- assign switch_url = counterpart.url | replace: "index.html", "" | replace: ".html", "" -%}
+{%- else -%}
+  {%- assign switch_url = site.data.i18n[other].prefix | append: "/" -%}
+{%- endif -%}
 <header>
   <h1>
-    <a href="/"
-      ><img src="{{ '/assets/images/logo.png' | relative_url }}" />PostTresor</a
+    <a href="{{ t.prefix }}/"
+      ><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />PostTresor</a
     >
   </h1>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{{ t.menu }}" />
+  <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
   <nav>
     <ul>
-      <li><a href="/">HOME</a></li>
-      <li><a href="/benefits">VORTEILE</a></li>
-      <li><a href="/#prices">PREISE</a></li>
-      <li><a href="/#contact">KONTAKT</a></li>
+      <li><a href="{{ t.prefix }}/">{{ t.nav.home }}</a></li>
+      <li><a href="{{ t.prefix }}/benefits">{{ t.nav.benefits }}</a></li>
+      <li><a href="{{ t.prefix }}/#prices">{{ t.nav.prices }}</a></li>
+      <li><a href="{{ t.prefix }}/#contact">{{ t.nav.contact }}</a></li>
+      <li class="lang"><a href="{{ switch_url }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.switch_title }}">{{ t.switch_code }}</a></li>
     </ul>
   </nav>
 </header>

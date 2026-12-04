@@ -7,13 +7,13 @@ lang: de
 <div class="teaserbg">
 
 {% include header.html %}
-{% include teaser.md %}
-{% include keyfacts.html %}
+{% include {{ page.lang }}/teaser.md %}
+{% include {{ page.lang }}/keyfacts.html %}
 
 </div>
 
-{% include testimonials.md %}
-{% include why.md %}
-{% include benefits_overview.html %}
-{% include graphic.html %}
+{% include {{ page.lang }}/testimonials.md %}
+{% include {{ page.lang }}/why.md %}
+{% include {{ page.lang }}/benefits_overview.html %}
+{% include {{ page.lang }}/graphic.html %}
 {% include plans.html %}

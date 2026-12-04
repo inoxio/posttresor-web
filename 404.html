@@ -5,19 +5,22 @@ lang: de
 permalink: /404.html
 ---
 
+{%- assign de = site.data.i18n.de.notfound -%}
+{%- assign en = site.data.i18n.en.notfound -%}
 <div class="teaserbg">
   {% include header.html %}
 
   <section class="teaser notfound">
-    <p class="eyebrow">Fehler 404</p>
-    <h1>Diese Seite haben wir nicht im Tresor gefunden.</h1>
-    <p>
-      Der Link ist veraltet oder die Adresse wurde falsch eingegeben. Hier geht
-      es weiter:
-    </p>
+    <p class="eyebrow">{{ de.eyebrow }}</p>
+    <h1>{{ de.title }}</h1>
+    <p>{{ de.text }}</p>
     <div class="cta">
-      <a class="button primary" href="/">Zur Startseite</a>
-      <a class="button" href="/#contact">Kontakt aufnehmen</a>
+      <a class="button primary" href="/">{{ de.home }}</a>
+      <a class="button" href="/#contact">{{ de.contact }}</a>
     </div>
+    <p class="english" lang="en">
+      {{ en.title }}
+      <a href="/en/">{{ en.home }}</a>
+    </p>
   </section>
 </div>

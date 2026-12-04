@@ -1,0 +1,7 @@
+{%- comment -%} hreflang-Verweise auf die jeweils andere Sprachfassung derselben Seite {%- endcomment -%}
+{%- if page.ref %}
+{%- assign versions = site.pages | where: "ref", page.ref %}
+{%- for v in versions %}
+    <link rel="alternate" hreflang="{{ v.lang }}" href="{{ v.url | replace: 'index.html', '' | replace: '.html', '' | absolute_url }}" />
+{%- endfor %}
+{%- endif %}

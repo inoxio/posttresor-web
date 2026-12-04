@@ -1,0 +1,38 @@
+# Preismodell – Zahlen einmal pflegen, Texte kommen aus i18n.yml.
+# price: Euro pro Postfach/Monat (deutsche Schreibweise, im Englischen wird das Komma ersetzt)
+# extra_ct: Cent pro zusätzlichem GB/Monat
+- id: one
+  name: Nano
+  price: "7,00"
+  mailboxes: 1
+  months: 12
+  included_gb: 1
+  extra_ct: 80
+- id: two
+  name: Small
+  price: "4,50"
+  mailboxes: 5
+  months: 36
+  included_gb: 3
+  extra_ct: 80
+- id: three
+  name: Medium
+  price: "3,50"
+  mailboxes: 20
+  months: 36
+  included_gb: 5
+  extra_ct: 72
+- id: four
+  name: Large
+  price: "2,50"
+  mailboxes: 100
+  months: 60
+  included_gb: 5
+  extra_ct: 64
+- id: five
+  name: Enterprise
+  price: "1,50"
+  mailboxes: 400
+  months: 60
+  included_gb: 10
+  extra_ct: 56
