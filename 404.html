@@ -1,24 +1,23 @@
 ---
 layout: default
+title: Seite nicht gefunden
+lang: de
+permalink: /404.html
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    margin: 10px auto;
-    max-width: 600px;
-    text-align: center;
-  }
-  h1 {
-    margin: 30px 0;
-    font-size: 4em;
-    line-height: 1;
-    letter-spacing: -1px;
-  }
-</style>
+<div class="teaserbg">
+  {% include header.html %}
 
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
+  <section class="teaser notfound">
+    <p class="eyebrow">Fehler 404</p>
+    <h1>Diese Seite haben wir nicht im Tresor gefunden.</h1>
+    <p>
+      Der Link ist veraltet oder die Adresse wurde falsch eingegeben. Hier geht
+      es weiter:
+    </p>
+    <div class="cta">
+      <a class="button primary" href="/">Zur Startseite</a>
+      <a class="button" href="/#contact">Kontakt aufnehmen</a>
+    </div>
+  </section>
 </div>
