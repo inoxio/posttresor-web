@@ -1,38 +1,37 @@
-# Preismodell – Zahlen einmal pflegen, Texte kommen aus i18n.yml.
-# price: Euro pro Postfach/Monat (deutsche Schreibweise, im Englischen wird das Komma ersetzt)
-# extra_ct: Cent pro zusätzlichem GB/Monat
-- id: one
-  name: Nano
-  price: "7,00"
-  mailboxes: 1
-  months: 12
-  included_gb: 1
-  extra_ct: 80
-- id: two
-  name: Small
-  price: "4,50"
-  mailboxes: 5
-  months: 36
-  included_gb: 3
-  extra_ct: 80
-- id: three
-  name: Medium
-  price: "3,50"
-  mailboxes: 20
-  months: 36
-  included_gb: 5
-  extra_ct: 72
-- id: four
-  name: Large
-  price: "2,50"
-  mailboxes: 100
-  months: 60
-  included_gb: 5
-  extra_ct: 64
-- id: five
-  name: Enterprise
-  price: "1,50"
-  mailboxes: 400
-  months: 60
-  included_gb: 10
-  extra_ct: 56
+# Preismodell – Zahlen einmal pflegen, die Texte kommen aus _data/i18n.yml (plans) und _includes/*/plans_intro.html.
+# Preise in deutscher Schreibweise; im Englischen wird das Komma durch einen Punkt ersetzt.
+
+term_months: 12            # Vertragslaufzeit für alle Pakete
+on_request_from: 400       # ab dieser Postfachzahl: individuelles Angebot
+
+storage:                   # gilt für alle Pakete; Backup und Betrieb sind im Preis enthalten
+  included_gb: 10          # je Archiv inklusive
+  block_gb: 10             # Abrechnung in angefangenen Paketen dieser Größe
+  block_price: "2,50"      # EUR je Paket und Monat
+
+# Beispielrechnung unter den Preisen. Bei Preisänderungen mitpflegen!
+example:
+  mailboxes: 10
+  gb: 25
+  mailbox_total: "45,00"   # 10 x 4,50
+  storage_blocks: 2        # (25 - 10) GB = 15 GB -> 2 angefangene Pakete
+  storage_total: "5,00"    # 2 x 2,50
+  total: "50,00"
+
+# Pakete: Preis je Postfach und Monat. Der Stufenpreis gilt für alle Postfächer des Kunden
+# (z. B. 19 Postfächer in Start = 85,50 EUR, 20 Postfächer in Team = 70,00 EUR).
+plans:
+  - id: one
+    name: Start
+    from: 1
+    to: 19
+    price: "4,50"
+  - id: two
+    name: Team
+    from: 20
+    to: 99
+    price: "3,50"
+  - id: three
+    name: Company
+    from: 100
+    price: "2,50"

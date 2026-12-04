@@ -13,16 +13,21 @@ de:
     description: "PostTresor: rechtssichere, revisionssichere und GoBD-konforme E-Mail-Archivierung als Software-as-a-Service – betrieben ausschließlich in Deutschland."
   plans:
     heading: Preise
-    currency_after: ""
-    month: "/Monat"
-    from: ab
-    mailbox_one: Postfach
-    mailbox_many: Postfächern
-    term: Vertragslaufzeit
-    months: Monate
-    archive_size: "Archivgröße:"
-    included: inklusive
-    each_extra: jedes weitere GB
+    per_mailbox: "pro Postfach und Monat"
+    mailboxes: Postfächer
+    from_n: "ab [n] Postfächern"
+    range_n: "[from] bis [to] Postfächer"
+    reseller_text: Für Reseller gelten besondere Konditionen.
+    reseller_link: Sprechen Sie uns an.
+    rules_heading: Für alle Pakete
+    term_title: Laufzeit
+    term_text: "Alle Pakete haben eine Vertragslaufzeit von <strong>[months]&nbsp;Monaten</strong>."
+    storage_title: Speicher und Backup
+    storage_text: "<strong>[gb]&nbsp;GB</strong> Archivspeicher sind inklusive. Jedes weitere angefangene Paket zu [block] GB kostet <strong>[price]&nbsp;EUR</strong> im Monat. Sicherung (Backup) und Betrieb sind im Preis enthalten."
+    request_title: Große Archive
+    request_text: "<strong>Ab [n]&nbsp;Postfächern</strong> erstellen wir Ihnen ein individuelles Angebot."
+    example_title: Beispiel
+    example_text: "[mb] Postfächer und [gb] GB Archiv: [mb] × [unit] EUR = [mbt] EUR, dazu [blocks] × [price] EUR Speicher über [incl] GB = [st] EUR. Zusammen [tot] EUR im Monat."
     excl_vat: alle Preise exkl. MwSt
     business_only: Dieses Angebot richtet sich ausschließlich an gewerbliche Kunden.
   stats:
@@ -62,15 +67,21 @@ en:
     description: "PostTresor: legally compliant, audit-proof and GoBD-compliant email archiving as software-as-a-service – operated exclusively in Germany."
   plans:
     heading: Pricing
-    month: "/month"
-    from: from
-    mailbox_one: mailbox
-    mailbox_many: mailboxes
-    term: contract term
-    months: months
-    archive_size: "Archive size:"
-    included: included
-    each_extra: each additional GB
+    per_mailbox: "per mailbox and month"
+    mailboxes: mailboxes
+    from_n: "from [n] mailboxes"
+    range_n: "[from] to [to] mailboxes"
+    reseller_text: Special terms apply to resellers.
+    reseller_link: Get in touch.
+    rules_heading: For all plans
+    term_title: Contract term
+    term_text: "All plans have a contract term of <strong>[months]&nbsp;months</strong>."
+    storage_title: Storage and backup
+    storage_text: "<strong>[gb]&nbsp;GB</strong> of archive storage are included. Each additional block of [block] GB (or part thereof) costs <strong>EUR&nbsp;[price]</strong> per month. Backup and operation are included in the price."
+    request_title: Large archives
+    request_text: "<strong>From [n]&nbsp;mailboxes</strong> we will prepare an individual quote."
+    example_title: Example
+    example_text: "[mb] mailboxes and [gb] GB of archive: [mb] × EUR [unit] = EUR [mbt], plus [blocks] × EUR [price] for storage above [incl] GB = EUR [st]. Total EUR [tot] per month."
     excl_vat: all prices excl. VAT
     business_only: This offer is aimed exclusively at business customers.
   stats:
