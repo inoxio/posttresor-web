@@ -1,0 +1,32 @@
+// Font Awesome Free 5.15.4 (Solid), selbst gehostet – es werden keine Daten an externe Server übertragen.
+// Schrift: SIL OFL 1.1 · Icons: CC BY 4.0 · https://fontawesome.com/license/free
+@font-face {
+  font-family: "Font Awesome 5 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url(fonts/fa-solid-900.woff2) format("woff2");
+}
+
+.fas {
+  display: inline-block;
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+}
+
+// Nur die tatsächlich verwendeten Icons
+.fa-certificate:before { content: "\f0a3"; }
+.fa-cloud:before { content: "\f0c2"; }
+.fa-eye:before { content: "\f06e"; }
+.fa-gavel:before { content: "\f0e3"; }
+.fa-hdd:before { content: "\f0a0"; }
+.fa-money-bill-alt:before { content: "\f3d1"; }
+.fa-server:before { content: "\f233"; }
+.fa-shield-alt:before { content: "\f3ed"; }
+.fa-tachometer-alt:before { content: "\f3fd"; }
+.fa-users:before { content: "\f0c0"; }

@@ -5,6 +5,10 @@ section.benefits {
     width: 95%;
   }
   margin: 5em auto;
+  @include breakpoint(mobileonly) {
+    margin: 2.5em auto;
+    width: 90%;
+  }
 
   h3 {
     text-align: center;
@@ -14,6 +18,10 @@ section.benefits {
     margin: 3em 0;
     font-weight: 200;
     font-size: 125%;
+    @include breakpoint(mobileonly) {
+      font-size: 110%;
+      margin: 2em 0;
+    }
 
     h4 {
       font-size: 150%;

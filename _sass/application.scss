@@ -6,24 +6,57 @@ $gray_color: #e2e5ee;
 
 $page_width: 1200px;
 
-@font-face {
-  font-family: "Exo";
-  src: url(fonts/Exo-Light.ttf);
+@mixin webfont($family, $file, $weight) {
+  @font-face {
+    font-family: $family;
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+    src: url(fonts/#{$file}.woff2) format("woff2");
+  }
 }
-@font-face {
-  font-family: "Titillium Web";
-  src: url(fonts/TitilliumWeb-Light.ttf);
+@include webfont("Exo", "Exo-200", 200);
+@include webfont("Exo", "Exo-600", 600);
+@include webfont("Titillium Web", "TitilliumWeb-300", 300);
+@include webfont("Titillium Web", "TitilliumWeb-400", 400);
+@include webfont("Titillium Web", "TitilliumWeb-600", 600);
+
+html {
+  scroll-behavior: smooth;
 }
 
 * {
   box-sizing: border-box;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 body {
   font-family: "Titillium Web", "Helvetica", sans-serif;
+  font-weight: 300;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden; // Sicherheitsnetz gegen seitliches Wackeln auf dem Handy
   padding: 0;
   margin: 0;
   color: $black_color;
+}
+
+a {
+  transition: color 0.2s, opacity 0.2s, background-color 0.2s;
+}
+
+:focus-visible {
+  outline: 3px solid $highlight_color;
+  outline-offset: 3px;
+}
+
+// Anker-Ziele nicht unter dem oberen Rand verstecken
+a[name] {
+  scroll-margin-top: 2em;
 }
 
 main {
@@ -47,12 +80,14 @@ main {
       @content;
     }
   } @else if $point == mobileonly {
-    @media (max-width: 400px) {
+    // Handys (auch große wie 430px) und kleine Tablets im Hochformat
+    @media (max-width: 640px) {
       @content;
     }
   }
 }
 
+@import "icons";
 @import "header";
 @import "teaser";
 @import "index";

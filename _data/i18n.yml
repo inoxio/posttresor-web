@@ -1,0 +1,83 @@
+de:
+  prefix: ""
+  switch_code: EN
+  switch_title: English
+  menu: Menü
+  nav:
+    home: HOME
+    benefits: VORTEILE
+    prices: PREISE
+    contact: KONTAKT
+  meta:
+    title: PostTresor – GoBD-konforme E-Mail-Archivierung
+    description: "PostTresor: rechtssichere, revisionssichere und GoBD-konforme E-Mail-Archivierung als Software-as-a-Service – betrieben ausschließlich in Deutschland."
+  plans:
+    heading: Preise
+    currency_after: ""
+    month: "/Monat"
+    from: ab
+    mailbox_one: Postfach
+    mailbox_many: Postfächern
+    term: Vertragslaufzeit
+    months: Monate
+    archive_size: "Archivgröße:"
+    included: inklusive
+    each_extra: jedes weitere GB
+    excl_vat: alle Preise exkl. MwSt
+    business_only: Dieses Angebot richtet sich ausschließlich an gewerbliche Kunden.
+  contact:
+    heading: Kontakt
+    email: E-Mail
+    phone: Telefon
+    social: Social Media
+  footer:
+    imprint: IMPRESSUM
+    privacy: DATENSCHUTZ
+    made_with: "Made with ♥ by"
+  notfound:
+    eyebrow: Fehler 404
+    title: Diese Seite haben wir nicht im Tresor gefunden.
+    text: Der Link ist veraltet oder die Adresse wurde falsch eingegeben. Hier geht es weiter.
+    home: Zur Startseite
+    contact: Kontakt aufnehmen
+en:
+  prefix: "/en"
+  switch_code: DE
+  switch_title: Deutsch
+  menu: Menu
+  nav:
+    home: HOME
+    benefits: BENEFITS
+    prices: PRICING
+    contact: CONTACT
+  meta:
+    title: PostTresor – GoBD-compliant email archiving
+    description: "PostTresor: legally compliant, audit-proof and GoBD-compliant email archiving as software-as-a-service – operated exclusively in Germany."
+  plans:
+    heading: Pricing
+    month: "/month"
+    from: from
+    mailbox_one: mailbox
+    mailbox_many: mailboxes
+    term: contract term
+    months: months
+    archive_size: "Archive size:"
+    included: included
+    each_extra: each additional GB
+    excl_vat: all prices excl. VAT
+    business_only: This offer is aimed exclusively at business customers.
+  contact:
+    heading: Contact
+    email: Email
+    phone: Phone
+    social: Social media
+  footer:
+    imprint: LEGAL NOTICE
+    privacy: PRIVACY POLICY
+    made_with: "Made with ♥ by"
+  notfound:
+    eyebrow: Error 404
+    title: We could not find this page in the vault.
+    text: The link is outdated or the address was entered incorrectly. Here is where to go next.
+    home: Back to home
+    contact: Get in touch

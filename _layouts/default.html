@@ -1,16 +1,16 @@
+{%- assign t = site.data.i18n[page.lang] -%}
 <!DOCTYPE html>
-<html lang="{{ page.lang | default: site.lang | default: 'en' }}">
+<html lang="{{ page.lang | default: 'de' }}">
   <head>
-    <title>PostTresor</title>
     <meta charset="utf-8" />
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ t.meta.title }}</title>
+    <meta name="description" content="{{ t.meta.description }}" />
+    <meta name="theme-color" content="#36277a" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {%- include lang_alternates.html %}
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}" />
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.0.4/css/all.css"
-    />
-    <link rel="icon" href="/favicon.png" />
+    <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" />
   </head>
 
   <body>

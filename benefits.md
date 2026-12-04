@@ -1,6 +1,6 @@
 ---
 layout: default
-ref: benfits
+ref: benefits
 lang: de
 ---
 
@@ -10,4 +10,4 @@ lang: de
 
 </div>
 
-{% include benefits.html %}
+{% include {{ page.lang }}/benefits.html %}

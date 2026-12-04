@@ -1,17 +1,18 @@
+{%- assign t = site.data.i18n[page.lang] -%}
 <footer>
   <section class="contact">
-    <h3><a name="contact">Kontakt</a></h3>
+    <h3><a name="contact">{{ t.contact.heading }}</a></h3>
     <div class="container">
       <div class="email">
-        <h4>E-Mail</h4>
+        <h4>{{ t.contact.email }}</h4>
         <a href="mailto:posttresor@inoxio.de">posttresor@inoxio.de</a>
       </div>
       <div class="phone">
-        <h4>Telefon</h4>
+        <h4>{{ t.contact.phone }}</h4>
         <a href="tel:+493614306456">+49 361 4306456</a>
       </div>
       <div class="social">
-        <h4>Social Media</h4>
+        <h4>{{ t.contact.social }}</h4>
         <ul>
           <li><a href="https://twitter.com/inoxio">Twitter</a></li>
           <li>
@@ -24,15 +25,17 @@
       </div>
     </div>
   </section>
-  <div class="content">
-    <nav>
-      <ul>
-        <li><a href="/imprint">IMPRESSUM</a></li>
-        <li><a href="/privacy">DATENSCHUTZ</a></li>
-      </ul>
-    </nav>
-    <div class="copyright">
-      Made with ♥ by<a href="https://inoxio.de">inoxio Quality Services GmbH</a>
+  <div class="bar">
+    <div class="content">
+      <nav>
+        <ul>
+          <li><a href="{{ t.prefix }}/imprint">{{ t.footer.imprint }}</a></li>
+          <li><a href="{{ t.prefix }}/privacy">{{ t.footer.privacy }}</a></li>
+        </ul>
+      </nav>
+      <div class="copyright">
+        {{ t.footer.made_with }}<a href="https://inoxio.de">inoxio Quality Services GmbH</a>
+      </div>
     </div>
   </div>
 </footer>

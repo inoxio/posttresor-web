@@ -1,26 +1,142 @@
-section.imprint {
-  margin: 3em auto;
-  
+// Rechtstexte (Impressum, Datenschutz) – Aufbau analog zu inoxio.de:
+// dunkler Kopfbereich mit Titel, darunter eine Karte, die in den Kopf hineinragt.
+$legal_bg: #f6f4f8;
+
+.legal-head {
+  padding-bottom: 5em;
+
+  .page-title {
+    max-width: $page_width;
+    margin: 1.5em auto 0;
+    padding: 0 2em;
+    text-align: center;
+
+    .eyebrow {
+      margin: 0 0 0.75em;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #f29ba8 /* helleres $secondary_color */;
+    }
+
+    h1 {
+      margin: 0;
+      font-family: "Exo", sans-serif;
+      font-weight: 200;
+      font-size: 3rem;
+      line-height: 1.15;
+      color: white;
+      word-break: break-word;
+
+      @include breakpoint(mobileonly) {
+        font-size: 2rem;
+      }
+    }
+  }
+}
+
+.legal-bg {
+  background: $legal_bg;
+  padding: 0 1em 4em;
+  @include breakpoint(mobileonly) {
+    padding: 0 0.6em 2.5em;
+  }
+}
+
+article.legal {
+  position: relative;
+  max-width: 860px;
+  margin: -3em auto 0;
+  padding: 2em 1.5em;
+
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(54, 39, 122, 0.12);
+
+  font-size: 95%;
+  font-weight: 300;
+  line-height: 1.7;
+
+  @include breakpoint(tablet) {
+    padding: 3em;
+  }
+
+  h2,
+  h3 {
+    text-align: left;
+    font-family: "Titillium Web", sans-serif;
+    line-height: 1.25;
+  }
+
+  h2 {
+    margin: 2.5em 0 0.8em;
+    padding-top: 1.5em;
+    border-top: 1px solid rgba($black_color, 0.1);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: $main_color;
+
+    &:first-child {
+      margin-top: 0;
+      padding-top: 0;
+      border-top: 0;
+    }
+  }
+
+  h3 {
+    margin: 2em 0 0.5em;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: $secondary_color;
+  }
+
+  p {
+    margin: 0 0 1em;
+  }
+
+  ul {
+    padding-left: 1.2em;
+
+    li::marker {
+      color: $secondary_color;
+    }
+  }
+
+  a {
+    color: $secondary_color;
+    word-break: break-word;
+  }
+
+  // Impressum: tabellenartige Zeilen
   .row {
     display: flex;
-    @include breakpoint(mobileonly){
+    margin: 0;
+    padding: 0.6em 0.75em;
+    border-bottom: 1px solid rgba($black_color, 0.08);
+    transition: background-color 0.2s;
+
+    @include breakpoint(mobileonly) {
       display: block;
     }
-    
-    margin: 1em 0;
-    
-    .label {
-      flex: 1 1 30%;
-      font-style: italic;
-      color: #888;
+
+    &:hover {
+      background: $legal_bg;
     }
+
+    .label {
+      flex: 0 0 35%;
+      font-style: normal;
+      font-weight: 600;
+      color: $main_color;
+    }
+
     .value {
-      flex: 1 1 70%;
-      
+      flex: 1 1 65%;
+
       & > p:first-of-type {
         margin-top: 0;
       }
     }
-    
   }
 }
