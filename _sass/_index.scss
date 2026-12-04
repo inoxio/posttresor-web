@@ -327,6 +327,12 @@ section.plans {
         font-weight: 300;
         line-height: 1.55;
       }
+
+      // wichtige Zahlen hervorheben
+      strong {
+        font-weight: 600;
+        color: $main_color;
+      }
     }
   }
 
