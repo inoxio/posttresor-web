@@ -12,6 +12,7 @@ lang: de
 
 </div>
 
+{% include stats.html %}
 {% include {{ page.lang }}/testimonials.md %}
 {% include {{ page.lang }}/why.md %}
 {% include {{ page.lang }}/benefits_overview.html %}

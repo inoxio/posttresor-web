@@ -1,0 +1,14 @@
+# Kennzahlen aus dem Live-System für den Bereich "In Zahlen" auf der Startseite.
+#
+# Aktualisieren (liest nur, schreibt nichts; dauert ein paar Sekunden):
+#   ssh pt 'bash -s' < scripts/collect-stats.sh
+# und die ausgegebenen drei Zeilen hier einsetzen.
+#
+# Der Bereich erscheint nur, wenn emails UND volume_tb gesetzt sind.
+#
+#   updated:   Monat der Erhebung, "2026-12" wird als 12/2026 angezeigt
+#   emails:    Summe aller Kundenarchive (Benno REST, Feld "found")
+#   volume_tb: Kapazität des EBS-Volumes unter /mnt/data in Terabyte (750 GB = 0.75)
+updated: "2026-12"
+emails: 2261779
+volume_tb: 0.75

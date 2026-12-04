@@ -1,0 +1,48 @@
+{%- comment -%}
+  Kennzahlen aus _data/stats.yml. Wird nur ausgegeben, wenn E-Mails und Volumen gesetzt sind.
+{%- endcomment -%}
+{%- assign st = site.data.stats -%}
+{%- if st.emails != "" and st.emails and st.volume_tb != "" and st.volume_tb -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign s = t.stats -%}
+
+{%- comment -%} E-Mails: ab 1 Mio. in Millionen, sonst in Tausend {%- endcomment -%}
+{%- if st.emails >= 1000000 -%}
+  {%- assign e_num = st.emails | divided_by: 1000000.0 | round: 1 -%}
+  {%- assign e_unit = s.million -%}
+{%- else -%}
+  {%- assign e_num = st.emails | divided_by: 1000.0 | round: 0 -%}
+  {%- assign e_unit = s.thousand -%}
+{%- endif -%}
+{%- comment -%} Volumen: ab 1 TB in TB, sonst in GB {%- endcomment -%}
+{%- if st.volume_tb >= 1 -%}
+  {%- assign v_num = st.volume_tb | round: 1 -%}
+  {%- assign v_unit = "TB" -%}
+{%- else -%}
+  {%- assign v_num = st.volume_tb | times: 1000 | round: 0 -%}
+  {%- assign v_unit = "GB" -%}
+{%- endif -%}
+{%- comment -%} Ganze Zahlen ohne ".0" anzeigen, im Deutschen mit Komma {%- endcomment -%}
+{%- assign e_num = e_num | append: "" | replace: ".0", "" -%}
+{%- assign v_num = v_num | append: "" | replace: ".0", "" -%}
+{%- if page.lang == "de" -%}
+  {%- assign e_num = e_num | replace: ".", "," -%}
+  {%- assign v_num = v_num | replace: ".", "," -%}
+{%- endif -%}
+<section class="stats">
+  <h3>{{ s.heading }}</h3>
+  <div class="figures">
+    <div class="figure">
+      <div class="value"><span class="num">{{ e_num }}</span><span class="unit">{{ e_unit }}</span></div>
+      <div class="label">{{ s.emails }}</div>
+    </div>
+    <div class="figure">
+      <div class="value"><span class="num">{{ v_num }}</span><span class="unit">{{ v_unit }}</span></div>
+      <div class="label">{{ s.volume }}</div>
+    </div>
+  </div>
+  {%- if st.updated != "" and st.updated %}
+  <p class="asof">{{ s.as_of }} {{ st.updated | split: "-" | reverse | join: "/" }}</p>
+  {%- endif %}
+</section>
+{%- endif -%}
