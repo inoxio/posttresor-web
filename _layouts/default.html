@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: site.lang | default: 'en' }}">
   <head>
-    <title>PostTresor</title>
     <meta charset="utf-8" />
+    <title>{% if page.title %}{{ page.title }} | {% endif %}PostTresor – GoBD-konforme E-Mail-Archivierung</title>
+    <meta
+      name="description"
+      content="PostTresor: rechtssichere, revisionssichere und GoBD-konforme E-Mail-Archivierung als Software-as-a-Service – betrieben ausschließlich in Deutschland."
+    />
+    <meta name="theme-color" content="#36277a" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}" />
-    <link
-      rel="stylesheet"
-      href="https://use.fontawesome.com/releases/v5.0.4/css/all.css"
-    />
-    <link rel="icon" href="/favicon.png" />
+    <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" />
   </head>
 
   <body>
