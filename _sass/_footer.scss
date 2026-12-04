@@ -1,34 +1,40 @@
-
 footer {
-  /* Permalink - use to edit and share this gradient: http://colorzilla.com/gradient-editor/#36277a+0,e84a61+100 */
-  background: $main_color; /* Old browsers */
-  background: -moz-linear-gradient(-45deg, $main_color 0%, $secondary_color 100%); /* FF3.6-15 */
-  background: -webkit-linear-gradient(-45deg, $main_color 0%,$secondary_color 100%); /* Chrome10-25,Safari5.1-6 */
-  background: linear-gradient(135deg, $main_color 0%,$secondary_color 100%); /* W3C, IE10+, FF16+, Chrome26+, Opera12+, Safari7+ */
-  
-  color: white;
   margin: 1em auto 0;
-  padding: 1em;
-  
+
   a {
-    color: white;
+    color: inherit;
   }
-  
+
+  // Verlauf nur auf der unteren Leiste, damit der Kontaktbereich lesbar bleibt
+  .bar {
+    background: $main_color;
+    background: linear-gradient(135deg, $main_color 0%, $secondary_color 100%);
+    color: white;
+    padding: 1.2em 1em;
+  }
+
   .content {
     display: flex;
-    @include breakpoint(mobileonly){
+    @include breakpoint(mobileonly) {
       display: block;
     }
-    
-    a {
-      margin: 0.5em;
-    }
-    
+
     max-width: $page_width;
     margin: 0 auto;
-    
+
     flex-direction: row-reverse;
     flex-wrap: wrap;
+    align-items: center;
+
+    a {
+      margin: 0.5em;
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+
+      &:hover {
+        border-bottom-color: $highlight_color;
+      }
+    }
 
     .copyright {
       flex: 1 1 auto;
@@ -40,7 +46,7 @@ footer {
       flex: 0 0 auto;
       text-align: right;
 
-      @include breakpoint(mobileonly){
+      @include breakpoint(mobileonly) {
         text-align: center;
       }
 
@@ -53,13 +59,16 @@ footer {
 
         li {
           display: inline-block;
+          list-style: none;
           padding: 0;
           margin: 0;
+          font-weight: 600;
+          letter-spacing: 0.1em;
+          font-size: 90%;
         }
       }
     }
   }
-  
 }
 
 .contact {
@@ -84,8 +93,21 @@ footer {
     font-size: 150%;
     
     h4 {
-      font-weight: 200;
-      margin: 0;
+      font-weight: 600;
+      font-size: 80%;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: $secondary_color;
+      margin: 0 0 0.3em;
+    }
+
+    a {
+      color: $main_color;
+      text-decoration: none;
+
+      &:hover {
+        color: $secondary_color;
+      }
     }
     
     div {

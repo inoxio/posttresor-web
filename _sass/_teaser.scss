@@ -25,6 +25,10 @@
 
   color: white;
   padding: 0 0 1em;
+
+  a {
+    text-decoration-color: rgba(255, 255, 255, 0.4);
+  }
 }
 
 section.teaser {
@@ -42,6 +46,8 @@ section.teaser {
 
     font-size: 400%;
     font-weight: 200;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
     font-family: "Exo", sans-serif;
     text-align: center;
     @include breakpoint(mobileonly) {
@@ -56,8 +62,73 @@ section.teaser {
     font-weight: 200;
     font-family: "Exo", sans-serif;
     text-align: center;
+    line-height: 1.5;
+
+    em {
+      font-style: normal;
+      font-weight: 600;
+    }
+  }
+
+  .cta {
+    margin-top: 2.5em;
+    text-align: center;
+
+    .button {
+      display: inline-block;
+      margin: 0.4em;
+      padding: 0.8em 2em;
+
+      font-size: 110%;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-decoration: none;
+      color: white;
+
+      border: 2px solid rgba(255, 255, 255, 0.6);
+      border-radius: 999px;
+      transition: background-color 0.2s, border-color 0.2s, transform 0.2s,
+        box-shadow 0.2s;
+
+      &:hover {
+        background-color: rgba(255, 255, 255, 0.12);
+        border-color: white;
+      }
+
+      &.primary {
+        color: $main_color;
+        background-color: white;
+        border-color: white;
+
+        &:hover {
+          background-color: white;
+          transform: translateY(-2px);
+          box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+      }
+    }
   }
 }
 
-main .teaser h1 {
+// 404-Seite
+section.teaser.notfound {
+  margin: 3em auto 4em;
+
+  .eyebrow {
+    margin: 0;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #f29ba8;
+  }
+
+  h1 {
+    margin: 0.4em auto;
+    font-size: 300%;
+    @include breakpoint(mobileonly) {
+      font-size: 220%;
+    }
+  }
 }

@@ -1,55 +1,111 @@
 header {
-  padding: 1em 2em;
+  padding: 1.2em 2em;
   display: flex;
-  @include breakpoint(mobileonly){
-    display: block;
-  }
+  align-items: center;
   max-width: $page_width;
   margin: 0 auto;
+
+  @include breakpoint(mobileonly) {
+    display: block;
+    padding: 1em;
+    text-align: center;
+  }
 
   h1 {
     flex: 0 0 auto;
     margin: 0;
+    font-family: "Exo", sans-serif;
     font-weight: 200;
-    font-size: 50px;
+    font-size: 44px;
+    line-height: 1.2;
 
     img {
-      width: 65px;
-      margin-right: 10px;
-      vertical-align: -25%;
+      width: 56px;
+      margin-right: 12px;
+      vertical-align: middle;
     }
 
-    @include breakpoint(mobileonly){
-      font-size: 40px;
+    @include breakpoint(mobileonly) {
+      font-size: 36px;
       img {
-        width: 50px;
+        width: 46px;
       }
     }
-    
+
     a {
       text-decoration: none;
     }
   }
+
   nav {
     flex: 1 1 auto;
     text-align: right;
-    
+
+    @include breakpoint(mobileonly) {
+      text-align: center;
+      margin-top: 0.5em;
+    }
+
     ul {
       display: inline-block;
+      margin: 0;
+      padding: 0;
 
       li {
         display: inline-block;
+        list-style: none;
+
+        a {
+          position: relative;
+          display: inline-block;
+          margin: 0 0 0 0.25em;
+          padding: 0.5em 0.9em;
+
+          font-size: 16px;
+          font-weight: 600;
+          letter-spacing: 0.14em;
+          text-transform: uppercase;
+          text-decoration: none;
+          color: rgba(255, 255, 255, 0.85);
+
+          // animierter Unterstrich in der Akzentfarbe
+          &:after {
+            content: "";
+            position: absolute;
+            left: 0.9em;
+            right: 0.9em;
+            bottom: 0.2em;
+            height: 2px;
+            background: $highlight_color;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.25s ease;
+          }
+
+          &:hover,
+          &:focus-visible {
+            color: white;
+            &:after {
+              transform: scaleX(1);
+            }
+          }
+
+          @include breakpoint(mobileonly) {
+            font-size: 13px;
+            letter-spacing: 0.08em;
+            margin: 0;
+            padding: 0.5em 0.6em;
+            &:after {
+              left: 0.6em;
+              right: 0.6em;
+            }
+          }
+        }
       }
     }
-
-    @include breakpoint(mobileonly){
-      display: none;
-    }
   }
-  
+
   a {
-    margin: 0 10px 0 0;
     color: white;
   }
-  
 }
