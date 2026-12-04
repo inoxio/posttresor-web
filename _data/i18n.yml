@@ -25,6 +25,13 @@ de:
     each_extra: jedes weitere GB
     excl_vat: alle Preise exkl. MwSt
     business_only: Dieses Angebot richtet sich ausschließlich an gewerbliche Kunden.
+  stats:
+    heading: In Zahlen
+    emails: archivierte E-Mails
+    volume: Speicherkapazität
+    million: Mio.
+    thousand: Tsd.
+    as_of: Stand
   contact:
     heading: Kontakt
     email: E-Mail
@@ -66,6 +73,13 @@ en:
     each_extra: each additional GB
     excl_vat: all prices excl. VAT
     business_only: This offer is aimed exclusively at business customers.
+  stats:
+    heading: By the numbers
+    emails: archived emails
+    volume: storage capacity
+    million: million
+    thousand: thousand
+    as_of: As of
   contact:
     heading: Contact
     email: Email
