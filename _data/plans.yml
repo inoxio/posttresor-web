@@ -18,8 +18,8 @@ example:
   storage_total: "5,00"    # 2 x 2,50
   total: "50,00"
 
-# Pakete: Preis je Postfach und Monat. Bestpreis-Regel: man zahlt nie mehr, als die nächste
-# Stufe zum Mindestumfang kosten würde (z. B. 19 Postfächer in Start = 85,50, 20 in Business = 70,00).
+# Pakete: Preis je Postfach und Monat. Der Stufenpreis gilt für alle Postfächer des Kunden
+# (z. B. 19 Postfächer in Start = 85,50 EUR, 20 Postfächer in Business = 70,00 EUR).
 plans:
   - id: one
     name: Start

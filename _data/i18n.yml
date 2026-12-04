@@ -22,8 +22,6 @@ de:
     term_text: "Alle Pakete haben eine Vertragslaufzeit von [months] Monaten."
     storage_title: Speicher und Backup
     storage_text: "[gb] GB Archivspeicher sind inklusive. Jedes weitere angefangene Paket zu [block] GB kostet [price] EUR im Monat. Sicherung (Backup) und Betrieb sind im Preis enthalten."
-    best_title: Bestpreis-Regel
-    best_text: "Wäre die nächsthöhere Stufe für Ihre Postfächer günstiger, berechnen wir automatisch den niedrigeren Preis. Sie zahlen nie mehr als dort."
     request_title: Große Archive
     request_text: "Ab [n] Postfächern erstellen wir Ihnen ein individuelles Angebot."
     example_title: Beispiel
@@ -76,8 +74,6 @@ en:
     term_text: "All plans have a contract term of [months] months."
     storage_title: Storage and backup
     storage_text: "[gb] GB of archive storage are included. Each additional block of [block] GB (or part thereof) costs EUR [price] per month. Backup and operation are included in the price."
-    best_title: Best-price rule
-    best_text: "If the next higher tier would be cheaper for your number of mailboxes, we automatically charge the lower price. You never pay more than that."
     request_title: Large archives
     request_text: "From [n] mailboxes we will prepare an individual quote."
     example_title: Example
