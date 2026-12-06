@@ -39,7 +39,7 @@ The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in providing 
 
 This website does not set any cookies. To improve our offering, we measure how the website is used with the software Umami, which we operate ourselves. The analytics script is loaded from our domain stats.inoxio.de; the data is stored on a server we operate in Frankfurt am Main (Amazon Web Services data centre) and is not passed on to third parties.
 
-We record the page visited, the referring page (referrer), language, screen size, browser, operating system, the approximate country of origin, and which sections of a page you have looked at. Your IP address is not stored. An anonymous value is generated that does not identify you and that we cannot use to recognise you. We do not combine the data with other data and only use it in aggregated form.
+We record the page visited, the referring page (referrer), language, screen size, browser, operating system, the approximate country of origin, and which sections and content blocks of a page you have looked at, how far you have scrolled the page and which links you have clicked. Your IP address is not stored. An anonymous value is generated that does not identify you and that we cannot use to recognise you. We do not combine the data with other data and only use it in aggregated form.
 
 The legal basis is Art. 6(1)(f) GDPR. Our legitimate interest lies in statistical analysis in order to make the website clearer and more useful. You can object to the measurement by enabling the "Do Not Track" setting in your browser, in which case no measurement takes place. Alternatively, an informal message to the address above is sufficient.
 

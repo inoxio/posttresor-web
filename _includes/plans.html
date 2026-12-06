@@ -27,7 +27,7 @@
     {%- else -%}
       {%- assign range = p.from_n | replace: "[n]", plan.from -%}
     {%- endif %}
-    <li class="plan {{ plan.id }}">
+    <li class="plan {{ plan.id }}" data-track="plans/{{ plan.name | downcase }}">
       <h4>{{ plan.name }}</h4>
       <div class="info price">
         <span class="currency">EUR</span><span class="number">{{ price }}</span>
@@ -38,10 +38,10 @@
     {%- endfor %}
   </ul>
 
-  <p class="reseller-note">{{ p.reseller_text }} <a href="{{ t.prefix }}/#contact">{{ p.reseller_link }}</a></p>
+  <p class="reseller-note" data-track="plans/reseller">{{ p.reseller_text }} <a href="{{ t.prefix }}/#contact">{{ p.reseller_link }}</a></p>
 
   <h5 class="rules-heading">{{ p.rules_heading }}</h5>
-  <div class="plan-rules">
+  <div class="plan-rules" data-track="plans/rules">
     <div class="rule">
       <h4>{{ p.term_title }}</h4>
       <p>{{ p.term_text | replace: "[months]", d.term_months }}</p>
@@ -56,7 +56,7 @@
     </div>
   </div>
 
-  <p class="plan-example"><strong>{{ p.example_title }}:</strong>
+  <p class="plan-example" data-track="plans/example"><strong>{{ p.example_title }}:</strong>
     {{ p.example_text | replace: "[mb]", d.example.mailboxes | replace: "[gb]", d.example.gb | replace: "[unit]", unit | replace: "[mbt]", ex_mbt | replace: "[blocks]", d.example.storage_blocks | replace: "[price]", block_price | replace: "[incl]", d.storage.included_gb | replace: "[st]", ex_st | replace: "[tot]", ex_tot }}
   </p>
 
