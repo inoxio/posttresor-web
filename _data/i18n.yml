@@ -1,16 +1,19 @@
 de:
   prefix: ""
+  locale: de_DE
   switch_code: EN
   switch_title: English
   menu: Menü
   nav:
     home: HOME
     benefits: VORTEILE
+    guides: RATGEBER
     prices: PREISE
     contact: KONTAKT
   meta:
     title: PostTresor – GoBD-konforme E-Mail-Archivierung
     description: "PostTresor: rechtssichere, revisionssichere und GoBD-konforme E-Mail-Archivierung als Software-as-a-Service – betrieben ausschließlich in Deutschland."
+    image_alt: "PostTresor – GoBD-konforme E-Mail-Archivierung als Service"
   plans:
     heading: Preise
     per_mailbox: "pro Postfach und Monat"
@@ -42,6 +45,23 @@ de:
     email: E-Mail
     phone: Telefon
     social: Social Media
+  back:
+    home: "« Zurück zur Startseite"
+    guides: "« Zurück zu den Ratgebern"
+  faq:
+    heading: Häufige Fragen
+  to_top: "Nach oben"
+  guides:
+    url: /ratgeber/
+    all: "Alle Ratgeber »"
+    heading: Ratgeber
+    eyebrow: Ratgeber
+    intro: Antworten zu GoBD, Aufbewahrungsfristen und revisionssicherer E-Mail-Archivierung.
+    read_more: "Weiterlesen »"
+    disclaimer: "Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung."
+    cta_title: PostTresor ausprobieren
+    cta_text: Wir beraten Sie gern zu Ihrer E-Mail-Archivierung.
+    cta_button: Kontakt aufnehmen
   footer:
     imprint: IMPRESSUM
     privacy: DATENSCHUTZ
@@ -54,17 +74,20 @@ de:
     contact: Kontakt aufnehmen
 en:
   prefix: "/en"
+  locale: en_US
   switch_code: DE
   switch_title: Deutsch
   menu: Menu
   nav:
     home: HOME
     benefits: BENEFITS
+    guides: GUIDES
     prices: PRICING
     contact: CONTACT
   meta:
     title: PostTresor – GoBD-compliant email archiving
     description: "PostTresor: legally compliant, audit-proof and GoBD-compliant email archiving as software-as-a-service – operated exclusively in Germany."
+    image_alt: "PostTresor – GoBD-compliant email archiving as a service"
   plans:
     heading: Pricing
     per_mailbox: "per mailbox and month"
@@ -96,6 +119,23 @@ en:
     email: Email
     phone: Phone
     social: Social media
+  back:
+    home: "« Back to home"
+    guides: "« Back to the guides"
+  faq:
+    heading: Frequently asked questions
+  to_top: "Back to top"
+  guides:
+    url: /en/guides/
+    all: "All guides »"
+    heading: Guides
+    eyebrow: Guide
+    intro: Answers on GoBD, retention periods and audit-proof email archiving.
+    read_more: "Read more »"
+    disclaimer: "This article is for general information only and is not legal or tax advice."
+    cta_title: Try PostTresor
+    cta_text: We are happy to advise you on your email archiving.
+    cta_button: Get in touch
   footer:
     imprint: LEGAL NOTICE
     privacy: PRIVACY POLICY

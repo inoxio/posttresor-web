@@ -1,0 +1,57 @@
+---
+layout: default
+---
+{%- assign t = site.data.i18n[page.lang] -%}
+<div class="teaserbg">
+  {% include header.html %}
+</div>
+
+<section class="benefits guide">
+  {% include back_link.html target="guides" %}
+  <h1>{{ page.headline | default: page.title }}</h1>
+
+  <article>
+    {{ content }}
+
+    <p class="disclaimer">{{ t.guides.disclaimer }}</p>
+  </article>
+
+  <article class="guide-cta">
+    <h2>{{ t.guides.cta_title }}</h2>
+    <p>{{ t.guides.cta_text }}</p>
+    <a class="button" href="{{ t.prefix }}/#contact">{{ t.guides.cta_button }}</a>
+  </article>
+
+  <article>
+    <h2>{{ t.guides.heading }}</h2>
+    <ul class="related">
+      {%- for g in site.data.guides[page.lang] %}
+      {%- unless g.ref == page.ref %}
+      <li><a href="{{ g.url }}">{{ g.title }}</a> – {{ g.text }}</li>
+      {%- endunless %}
+      {%- endfor %}
+    </ul>
+  </article>
+
+  {% include back_link.html target="guides" %}
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ page.headline | default: page.title | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "inLanguage": {{ page.lang | jsonify }},
+  "datePublished": {{ page.published | jsonify }},
+  "dateModified": {{ page.published | jsonify }},
+  "mainEntityOfPage": {{ page.url | absolute_url | jsonify }},
+  "image": {{ '/assets/images/og-image.png' | absolute_url | jsonify }},
+  "author": { "@type": "Organization", "name": "inoxio Quality Services GmbH", "url": "https://inoxio.de" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "inoxio Quality Services GmbH",
+    "logo": { "@type": "ImageObject", "url": {{ '/assets/images/logo.png' | absolute_url | jsonify }} }
+  }
+}
+</script>

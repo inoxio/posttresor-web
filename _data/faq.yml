@@ -1,0 +1,72 @@
+# Häufige Fragen für die Startseite. Die Antworten erscheinen sichtbar auf der Seite
+# und als FAQPage-Markup (JSON-LD). HTML (z. B. Links) ist in den Antworten erlaubt.
+de:
+  - q: Was bedeutet GoBD-konforme E-Mail-Archivierung?
+    a: >-
+      Die GoBD verlangen, dass E-Mails mit der Funktion eines Handels- oder Geschäftsbriefs oder
+      eines Buchungsbelegs sowie die zu deren Verständnis nötige Korrespondenz in dem Format
+      aufbewahrt werden, in dem sie empfangen wurden, und zwar vollständig und unveränderbar.
+      Während der gesamten Aufbewahrungsfrist müssen sie jederzeit lesbar und maschinell auswertbar
+      sein; ein Ausdruck allein genügt nicht. PostTresor archiviert Ihre E-Mails automatisch und
+      revisionssicher und unterstützt Sie dabei, diese Anforderungen zu erfüllen. Die Verantwortung
+      für das Gesamtverfahren bleibt nach den GoBD beim Unternehmen. Mehr dazu im
+      <a href="/ratgeber/gobd-email-archivierung">Ratgeber zur GoBD</a>.
+  - q: Wie lange müssen E-Mails aufbewahrt werden?
+    a: >-
+      Das hängt vom Inhalt ab. Buchungsbelege wie Rechnungen sind seit 2025 acht Jahre
+      aufzubewahren, Handels- und Geschäftsbriefe sechs Jahre. Die Frist beginnt mit dem Ende des Kalenderjahres, in dem der Brief empfangen oder abgesandt wurde beziehungsweise der Beleg entstanden ist. Korrespondenz, die zum Verständnis der steuerlich vorgeschriebenen Aufzeichnungen nötig ist,
+      zählt zu den sonstigen Unterlagen (sechs Jahre). Einzelheiten stehen im <a href="/ratgeber/aufbewahrungsfristen-emails">Ratgeber zu den Aufbewahrungsfristen</a>.
+  - q: Was ist der Unterschied zwischen E-Mail-Archiv und Backup?
+    a: >-
+      Ein Backup sichert den aktuellen Datenbestand, damit er nach einem Ausfall
+      wiederhergestellt werden kann. Je nachdem, wie lange Sicherungen vorgehalten werden, können gelöschte oder veränderte E-Mails dort verloren gehen. Ein Archiv bewahrt E-Mails dagegen unveränderbar auf und hält sie über die Aufbewahrungsfrist hinweg auffindbar.
+      Beim PostTresor sind zusätzlich regelmäßige Backups des Archivs enthalten.
+  - q: Wo werden meine E-Mails gespeichert?
+    a: >-
+      Ausschließlich in AWS-Rechenzentren auf deutschem Staatsgebiet. Auch die regelmäßigen
+      Backups (Snapshots) liegen nur in Deutschland.
+  - q: Was kostet die E-Mail-Archivierung mit PostTresor?
+    a: >-
+      Abgerechnet wird pro archiviertem Postfach und Monat – je mehr Postfächer, desto
+      günstiger wird jedes einzelne. Archivspeicher, Backup und Betrieb sind enthalten,
+      zusätzlicher Speicher wird in Paketen berechnet. Die aktuellen Preise finden Sie im
+      Abschnitt <a href="/#prices">Preise</a>.
+  - q: Brauche ich eigene Hardware oder Software?
+    a: >-
+      Nein. PostTresor ist ein reiner Software-as-a-Service. Bereitstellung, Betrieb und
+      Wartung übernehmen wir. Technisch basiert die Lösung auf Benno MailArchiv und
+      Amazon Web Services.
+en:
+  - q: What does GoBD-compliant email archiving mean?
+    a: >-
+      The GoBD require that emails that function as a commercial or business letter or as an
+      accounting record, and the correspondence needed to understand them, are retained in the
+      format in which they were received, completely and unaltered. Throughout the retention
+      period they must remain readable and machine-analysable; a printout alone is not
+      sufficient. PostTresor archives your emails automatically and in an audit-proof way and
+      supports you in meeting these requirements. Under the GoBD, responsibility for the overall
+      process remains with the company. Learn more in our
+      <a href="/en/guides/gobd-email-archiving">guide to the GoBD</a>.
+  - q: How long do emails have to be retained?
+    a: >-
+      That depends on the content. Accounting records such as invoices must be kept for eight
+      years since 2025, commercial and business letters for six years. The period starts at the end of the calendar year in which the letter was received or sent or the record was created. Correspondence needed to understand the records required for tax purposes counts as
+      other documents (six years). Details are in our
+      <a href="/en/guides/email-retention-periods">guide to retention periods</a>.
+  - q: What is the difference between an email archive and a backup?
+    a: >-
+      A backup protects the current data so it can be restored after a failure. Depending on how long backups are kept, deleted or changed emails can be lost from it. An archive, by contrast, keeps emails unaltered and keeps them retrievable for the whole retention period. PostTresor additionally includes regular backups of the archive.
+  - q: Where are my emails stored?
+    a: >-
+      Exclusively in AWS data centers on German territory. The regular backups (snapshots)
+      are also stored in Germany only.
+  - q: How much does email archiving with PostTresor cost?
+    a: >-
+      You pay per archived mailbox and month – the more mailboxes you archive, the cheaper
+      each one becomes. Archive storage, backup and operation are included; additional storage
+      is billed in blocks. Current prices are in the <a href="/en/#prices">pricing</a> section.
+  - q: Do I need my own hardware or software?
+    a: >-
+      No. PostTresor is a pure software-as-a-service. We take care of provisioning, operation
+      and maintenance. Technically the solution is based on Benno MailArchiv and Amazon Web
+      Services.

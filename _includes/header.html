@@ -9,18 +9,22 @@
 {%- else -%}
   {%- assign switch_url = site.data.i18n[other].prefix | append: "/" -%}
 {%- endif -%}
+{%- assign in_guides = false -%}
+{%- if page.ref == "guides" -%}{%- assign in_guides = true -%}{%- endif -%}
+{%- for g in site.data.guides[page.lang] -%}{%- if g.ref == page.ref -%}{%- assign in_guides = true -%}{%- endif -%}{%- endfor -%}
 <header>
-  <h1>
+  <div class="logo">
     <a href="{{ t.prefix }}/"
-      ><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" />PostTresor</a
+      ><img src="{{ '/assets/images/logo.png' | relative_url }}" alt="" width="56" height="56" />PostTresor</a
     >
-  </h1>
+  </div>
   <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{{ t.menu }}" />
   <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
   <nav>
     <ul>
-      <li><a href="{{ t.prefix }}/">{{ t.nav.home }}</a></li>
-      <li><a href="{{ t.prefix }}/benefits">{{ t.nav.benefits }}</a></li>
+      <li><a href="{{ t.prefix }}/"{% if page.ref == "index" %} aria-current="page"{% endif %}>{{ t.nav.home }}</a></li>
+      <li><a href="{{ t.prefix }}/benefits"{% if page.ref == "benefits" %} aria-current="page"{% endif %}>{{ t.nav.benefits }}</a></li>
+      <li><a href="{{ t.guides.url }}"{% if in_guides %} aria-current="page"{% endif %}>{{ t.nav.guides }}</a></li>
       <li><a href="{{ t.prefix }}/#prices">{{ t.nav.prices }}</a></li>
       <li><a href="{{ t.prefix }}/#contact">{{ t.nav.contact }}</a></li>
       <li class="lang"><a href="{{ switch_url }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.switch_title }}">{{ t.switch_code }}</a></li>

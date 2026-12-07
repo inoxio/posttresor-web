@@ -2,11 +2,15 @@
 layout: default
 ref: privacy
 lang: de
+title: "Datenschutzerklärung | PostTresor"
+description: "Informationen zur Verarbeitung personenbezogener Daten beim Besuch von posttresor.de."
+permalink: /privacy
 ---
 
 <div class="teaserbg legal-head">
   {% include header.html %}
   <div class="page-title">
+    {% include back_link.html %}
     <p class="eyebrow">Rechtliches</p>
     <h1>Datenschutzerklärung</h1>
   </div>

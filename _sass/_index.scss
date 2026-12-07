@@ -4,7 +4,7 @@ main > section {
     margin: 3.5em auto;
   }
 
-  h3 {
+  h2, h1 {
     text-align: center;
     font-size: 300%;
     @include breakpoint(mobileonly) {
@@ -53,7 +53,7 @@ section.keyfacts {
 
     font-weight: 300;
 
-    h3 {
+    h2 {
       font-size: 150%;
       font-weight: 600;
       line-height: 1.3;
@@ -142,7 +142,7 @@ section.graphic {
 
       font-weight: 200;
 
-      h4 {
+      h3 {
         font-weight: 600;
         font-size: 120%;
         padding-top: 1em;
@@ -260,7 +260,7 @@ section.plans {
         box-shadow: 0 12px 24px rgba(10, 0, 61, 0.25);
       }
 
-      h4 {
+      h3 {
         font-family: "Exo", sans-serif;
         font-size: 150%;
         font-weight: 600;
@@ -309,7 +309,7 @@ section.plans {
   }
 
   // Regeln, die für alle Pakete gelten
-  h5.rules-heading {
+  h3.rules-heading {
     margin: 3em 0 0.8em;
     text-align: center;
     font-family: "Exo", sans-serif;
@@ -391,7 +391,7 @@ section.benefit_overview {
   background-color: $gray_color;
   color: $main_color;
 
-  h3 {
+  h2 {
     padding-top: 1em;
   }
 
@@ -454,7 +454,7 @@ section.benefit_overview {
       color: $secondary_color;
     }
 
-    h4 {
+    h3 {
       margin: 0 0 0.5em;
       font-weight: 600;
     }
@@ -471,7 +471,7 @@ section.stats {
   background: white;
   text-align: center;
 
-  h3 {
+  h2 {
     margin-top: 1.2em;
   }
 
@@ -522,5 +522,150 @@ section.stats {
     margin: 1.5em 0 0;
     font-size: 0.85rem;
     opacity: 0.6;
+  }
+}
+
+// Ratgeber-Kacheln auf der Startseite
+section.guides {
+  width: 90%;
+  max-width: 960px;
+
+  .intro {
+    margin: -0.5em auto 2em;
+    text-align: center;
+    font-size: 125%;
+    font-weight: 200;
+  }
+
+  .cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2em;
+  }
+
+  .card {
+    flex: 1 1 300px;
+    display: block;
+    padding: 1.4em 1.6em;
+    background: #f6f4f8;
+    border-radius: 8px;
+    color: $black_color;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+
+    &:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(10, 0, 61, 0.15);
+    }
+
+    h3 {
+      margin: 0 0 0.5em;
+      font-size: 130%;
+      font-weight: 600;
+      color: $main_color;
+    }
+
+    span {
+      display: block;
+      font-weight: 300;
+    }
+
+    em {
+      display: block;
+      margin-top: 0.8em;
+      font-style: normal;
+      font-weight: 600;
+      color: $secondary_color;
+    }
+  }
+}
+
+// Häufige Fragen
+section.faq {
+  width: 90%;
+  max-width: 860px;
+
+  .items {
+    margin-top: 1em;
+  }
+
+  .item {
+    margin: 0 0 1em;
+    padding: 1.1em 1.4em;
+    background: #f6f4f8;
+    border-radius: 8px;
+
+    h3 {
+      margin: 0 0 0.4em;
+      font-size: 120%;
+      font-weight: 600;
+      color: $secondary_color;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    a {
+      color: $main_color;
+    }
+  }
+}
+
+// "Nach oben" am Ende der Abschnitte: überall gleich, mittig, klein und hell
+.to-top {
+  display: block;
+  width: 100%;
+  margin: 3em auto 0;
+  padding: 0;
+  text-align: center;
+  line-height: 1;
+
+  a {
+    display: inline-block;
+    padding: 0.4em 1em;
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    text-decoration: none;
+    color: rgba($black_color, 0.4);
+    transition: color 0.2s;
+
+    // feiner Pfeil aus zwei Linien über dem Text
+    &:before {
+      content: "";
+      display: block;
+      width: 7px;
+      height: 7px;
+      margin: 0 auto 0.7em;
+      border-top: 1px solid currentColor;
+      border-left: 1px solid currentColor;
+      transform: rotate(45deg);
+      transition: transform 0.2s;
+    }
+
+    &:hover,
+    &:focus-visible {
+      color: $secondary_color;
+      &:before {
+        transform: translateY(-2px) rotate(45deg);
+      }
+    }
+  }
+}
+
+section.guides .all {
+  margin: 1.5em 0 0;
+  text-align: center;
+  font-weight: 600;
+
+  a {
+    color: $main_color;
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
   }
 }

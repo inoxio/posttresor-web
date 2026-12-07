@@ -1,0 +1,14 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="benefits guide-index">
+  {% include back_link.html %}
+  <h1>{{ t.guides.heading }}</h1>
+  <p class="lead">{{ t.guides.intro }}</p>
+  {%- for g in site.data.guides[page.lang] %}
+  <article data-track="guides/{{ g.ref }}">
+    <h2><a href="{{ g.url }}">{{ g.title }}</a></h2>
+    <p>{{ g.text }}</p>
+    <p><a class="more" href="{{ g.url }}">{{ t.guides.read_more }}</a></p>
+  </article>
+  {%- endfor %}
+  {% include back_link.html %}
+</section>

@@ -1,0 +1,19 @@
+# Ratgeber-Beiträge (Startseite und "Weitere Beiträge"). Die Seiten selbst liegen in ratgeber/ und en/guides/.
+de:
+  - ref: gobd
+    url: /ratgeber/gobd-email-archivierung
+    title: GoBD und E-Mail-Archivierung
+    text: Welche E-Mails betroffen sind, welche Anforderungen die GoBD stellen und ob ein Postfach als Archiv genügt.
+  - ref: retention
+    url: /ratgeber/aufbewahrungsfristen-emails
+    title: Aufbewahrungsfristen für E-Mails
+    text: Sechs, acht oder zehn Jahre? Fristen, Fristbeginn und was nach Ablauf mit den Daten passiert.
+en:
+  - ref: gobd
+    url: /en/guides/gobd-email-archiving
+    title: GoBD and email archiving
+    text: Which emails are affected, what the GoBD require and whether a mailbox is enough as an archive.
+  - ref: retention
+    url: /en/guides/email-retention-periods
+    title: Retention periods for emails
+    text: Six, eight or ten years? Periods, start dates and what happens to the data afterwards.

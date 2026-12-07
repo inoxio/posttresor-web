@@ -1,5 +1,5 @@
 <section class="teaser" markdown="1">
-# Wie archivieren Sie eigentlich Ihre E-Mails?
+# GoBD-konforme E-Mail-Archivierung aus der Cloud
        
 _Rechtssichere_, _revisionssichere_ und  _GoBD-konforme_ E-Mail-Archivierung als
 Software-as-a-Service (SaaS). Sie profitieren von der Verfügbarkeit, Sicherheit 

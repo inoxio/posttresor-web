@@ -8,6 +8,11 @@ description: >-
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://www.posttresor.de"
 
+# Suchmaschinen-Verifizierung (optional): Meta-Tag-Inhalt aus Google Search Console bzw. Bing Webmaster Tools.
+# Alternativ die Domain per DNS-TXT-Eintrag verifizieren, dann bleiben die Werte leer.
+# google_site_verification: ""
+# bing_site_verification: ""
+
 # Build settings
 markdown: kramdown
 

@@ -35,6 +35,16 @@ Sprachumschalter im Menü die jeweils andere Fassung.
 
 Wer einen Text ändert, muss ihn in beiden Sprachen anpassen.
 
+## Suchmaschinenoptimierung
+
+- Titel und Beschreibung stehen je Seite im Front Matter (`title`, `description`); `_layouts/default.html` erzeugt daraus Canonical, Open Graph und Twitter-Card.
+- `hreflang` und `x-default` kommen aus `_includes/lang_alternates.html` (Seiten mit gleichem `ref`).
+- Strukturierte Daten: `_includes/jsonld.html` (Organisation, Produkt, Preise aus `_data/plans.yml`), `_includes/faq.html` (FAQPage aus `_data/faq.yml`) und `_layouts/guide.html` (Article).
+- Ratgeber-Beiträge liegen in `ratgeber/` (DE) und `en/guides/` (EN) und werden in `_data/guides.yml` verzeichnet.
+- `sitemap.xml` erzeugt `jekyll-sitemap`, `robots.txt` liegt im Projektstamm. Eine Seite ohne Indexierung bekommt `noindex: true` und `sitemap: false`.
+- Vorschaubild für Social Media: `assets/images/og-image.png` (1200×630).
+- Verifizierung der Search Console: Werte in `_config.yml` eintragen (siehe dort) oder per DNS-TXT-Eintrag.
+
 ## Deployment
 
 Jeder Push auf den Branch `main` baut die Seite über den Workflow

@@ -16,7 +16,7 @@
   {%- assign ex_tot = ex_tot | replace: ",", "." -%}
 {%- endif -%}
 <section class="plans">
-  <h3><a name="prices">{{ p.heading }}</a></h3>
+  <h2><a name="prices">{{ p.heading }}</a></h2>
   {% include {{ page.lang }}/plans_intro.html %}
   <ul>
     {%- for plan in d.plans %}
@@ -28,7 +28,7 @@
       {%- assign range = p.from_n | replace: "[n]", plan.from -%}
     {%- endif %}
     <li class="plan {{ plan.id }}" data-track="plans/{{ plan.name | downcase }}">
-      <h4>{{ plan.name }}</h4>
+      <h3>{{ plan.name }}</h3>
       <div class="info price">
         <span class="currency">EUR</span><span class="number">{{ price }}</span>
       </div>
@@ -40,7 +40,7 @@
 
   <p class="reseller-note" data-track="plans/reseller">{{ p.reseller_text }} <a href="{{ t.prefix }}/#contact">{{ p.reseller_link }}</a></p>
 
-  <h5 class="rules-heading">{{ p.rules_heading }}</h5>
+  <h3 class="rules-heading">{{ p.rules_heading }}</h3>
   <div class="plan-rules" data-track="plans/rules">
     <div class="rule">
       <h4>{{ p.term_title }}</h4>
@@ -62,4 +62,5 @@
 
   <div class="exclmwst">{{ p.excl_vat }}</div>
   <div class="exclmwst">{{ p.business_only }}</div>
+  {% include to_top.html %}
 </section>
