@@ -1,4 +1,6 @@
 <section class="teaser" markdown="1">
+<p class="eyebrow" markdown="0">How do you actually archive your emails?</p>
+
 # GoBD-compliant email archiving from the cloud
 
 _Legally compliant_, _audit-proof_ and _GoBD-compliant_ email archiving as
