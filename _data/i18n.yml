@@ -22,11 +22,11 @@ de:
     range_n: "[from] bis [to] Postfächer"
     reseller_text: Für Reseller gelten besondere Konditionen.
     reseller_link: Sprechen Sie uns an.
-    rules_heading: Für alle Pakete
+    rules_heading: Für alle Postfächer
     term_title: Laufzeit
-    term_text: "Alle Pakete haben eine Vertragslaufzeit von <strong>[months]&nbsp;Monaten</strong>."
+    term_text: "Alle Postfächer haben eine Vertragslaufzeit von <strong>[months]&nbsp;Monaten</strong>."
     storage_title: Speicher und Backup
-    storage_text: "<strong>[gb]&nbsp;GB</strong> Archivspeicher sind inklusive. Jedes weitere angefangene Paket zu [block] GB kostet <strong>[price]&nbsp;EUR</strong> im Monat. Sicherung (Backup) und Betrieb sind im Preis enthalten."
+    storage_text: "<strong>[gb]&nbsp;GB</strong> Archivspeicher sind inklusive. Jeder weitere angefangene Speicherblock zu [block] GB kostet <strong>[price]&nbsp;EUR</strong> im Monat. Sicherung (Backup) und Betrieb sind im Preis enthalten."
     request_title: Große Archive
     request_text: "<strong>Ab [n]&nbsp;Postfächern</strong> erstellen wir Ihnen ein individuelles Angebot."
     example_title: Beispiel
@@ -96,9 +96,9 @@ en:
     range_n: "[from] to [to] mailboxes"
     reseller_text: Special terms apply to resellers.
     reseller_link: Get in touch.
-    rules_heading: For all plans
+    rules_heading: For all mailboxes
     term_title: Contract term
-    term_text: "All plans have a contract term of <strong>[months]&nbsp;months</strong>."
+    term_text: "All mailboxes have a contract term of <strong>[months]&nbsp;months</strong>."
     storage_title: Storage and backup
     storage_text: "<strong>[gb]&nbsp;GB</strong> of archive storage are included. Each additional block of [block] GB (or part thereof) costs <strong>EUR&nbsp;[price]</strong> per month. Backup and operation are included in the price."
     request_title: Large archives

@@ -1,24 +1,24 @@
 # Preismodell – Zahlen einmal pflegen, die Texte kommen aus _data/i18n.yml (plans) und _includes/*/plans_intro.html.
 # Preise in deutscher Schreibweise; im Englischen wird das Komma durch einen Punkt ersetzt.
 
-term_months: 12            # Vertragslaufzeit für alle Pakete
+term_months: 12            # Vertragslaufzeit für alle Postfächer
 on_request_from: 400       # ab dieser Postfachzahl: individuelles Angebot
 
-storage:                   # gilt für alle Pakete; Backup und Betrieb sind im Preis enthalten
+storage:                   # gilt für alle Postfächer; Backup und Betrieb sind im Preis enthalten
   included_gb: 10          # je Archiv inklusive
-  block_gb: 10             # Abrechnung in angefangenen Paketen dieser Größe
-  block_price: "2,50"      # EUR je Paket und Monat
+  block_gb: 10             # Abrechnung in angefangenen Blöcken dieser Größe
+  block_price: "2,50"      # EUR je Block und Monat
 
 # Beispielrechnung unter den Preisen. Bei Preisänderungen mitpflegen!
 example:
   mailboxes: 10
   gb: 25
   mailbox_total: "45,00"   # 10 x 4,50
-  storage_blocks: 2        # (25 - 10) GB = 15 GB -> 2 angefangene Pakete
+  storage_blocks: 2        # (25 - 10) GB = 15 GB -> 2 angefangene Blöcke
   storage_total: "5,00"    # 2 x 2,50
   total: "50,00"
 
-# Pakete: Preis je Postfach und Monat. Der Stufenpreis gilt für alle Postfächer des Kunden
+# Preisstufen: Preis je Postfach und Monat. Der Stufenpreis gilt für alle Postfächer des Kunden
 # (z. B. 19 Postfächer in Start = 85,50 EUR, 20 Postfächer in Team = 70,00 EUR).
 plans:
   - id: one
