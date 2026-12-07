@@ -1,18 +1,18 @@
 {%- assign t = site.data.i18n[page.lang] -%}
 <footer>
   <section class="contact">
-    <h3><a name="contact">{{ t.contact.heading }}</a></h3>
+    <h2><a name="contact">{{ t.contact.heading }}</a></h2>
     <div class="container">
       <div class="email" data-track="contact/email">
-        <h4>{{ t.contact.email }}</h4>
+        <h3>{{ t.contact.email }}</h3>
         <a href="mailto:posttresor@inoxio.de">posttresor@inoxio.de</a>
       </div>
       <div class="phone" data-track="contact/phone">
-        <h4>{{ t.contact.phone }}</h4>
+        <h3>{{ t.contact.phone }}</h3>
         <a href="tel:+493614306456">+49 361 4306456</a>
       </div>
       <div class="social" data-track="contact/social">
-        <h4>{{ t.contact.social }}</h4>
+        <h3>{{ t.contact.social }}</h3>
         <ul>
           <li><a href="https://twitter.com/inoxio">Twitter</a></li>
           <li>
@@ -24,6 +24,7 @@
         </ul>
       </div>
     </div>
+    {% include to_top.html %}
   </section>
   <div class="bar">
     <div class="content">

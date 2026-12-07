@@ -1,0 +1,7 @@
+{%- comment -%} Zurück-Link; mit target="guides" geht es zur Ratgeber-Übersicht, sonst zur Startseite. {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- if include.target == "guides" -%}
+<p class="back-link"><a href="{{ t.guides.url }}">{{ t.back.guides }}</a></p>
+{%- else -%}
+<p class="back-link"><a href="{{ t.prefix }}/">{{ t.back.home }}</a></p>
+{%- endif -%}

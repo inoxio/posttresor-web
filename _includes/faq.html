@@ -1,0 +1,30 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign items = site.data.faq[page.lang] -%}
+<section class="faq">
+  <h2><a name="faq">{{ t.faq.heading }}</a></h2>
+  <div class="items">
+    {%- for item in items %}
+    <div class="item" data-track="faq/{{ forloop.index }}">
+      <h3>{{ item.q }}</h3>
+      <p>{{ item.a }}</p>
+    </div>
+    {%- endfor %}
+  </div>
+  {% include to_top.html %}
+</section>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "inLanguage": {{ page.lang | jsonify }},
+  "mainEntity": [
+    {%- for item in items %}
+    {
+      "@type": "Question",
+      "name": {{ item.q | jsonify }},
+      "acceptedAnswer": { "@type": "Answer", "text": {{ item.a | jsonify }} }
+    }{% unless forloop.last %},{% endunless %}
+    {%- endfor %}
+  ]
+}
+</script>

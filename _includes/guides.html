@@ -1,0 +1,16 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<section class="guides" id="guides">
+  <h2>{{ t.guides.heading }}</h2>
+  <p class="intro">{{ t.guides.intro }}</p>
+  <div class="cards">
+    {%- for g in site.data.guides[page.lang] %}
+    <a class="card" href="{{ g.url }}" data-track="guides/{{ g.ref }}">
+      <h3>{{ g.title }}</h3>
+      <span>{{ g.text }}</span>
+      <em>{{ t.guides.read_more }}</em>
+    </a>
+    {%- endfor %}
+  </div>
+  <p class="all"><a href="{{ t.guides.url }}">{{ t.guides.all }}</a></p>
+  {% include to_top.html %}
+</section>

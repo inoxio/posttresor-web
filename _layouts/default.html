@@ -1,19 +1,53 @@
 {%- assign t = site.data.i18n[page.lang] -%}
+{%- assign page_title = page.title | default: t.meta.title -%}
+{%- assign page_description = page.description | default: t.meta.description -%}
+{%- assign canonical = page.url | replace: 'index.html', '' | absolute_url -%}
+{%- assign og_image = '/assets/images/og-image.png' | absolute_url -%}
 <!DOCTYPE html>
 <html lang="{{ page.lang | default: 'de' }}">
   <head>
     <meta charset="utf-8" />
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ t.meta.title }}</title>
-    <meta name="description" content="{{ t.meta.description }}" />
+    <title>{{ page_title }}</title>
+    <meta name="description" content="{{ page_description | escape }}" />
+    {%- if page.noindex %}
+    <meta name="robots" content="noindex" />
+    {%- else %}
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="{{ canonical }}" />
+    {%- endif %}
     <meta name="theme-color" content="#36277a" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {%- if site.google_site_verification %}
+    <meta name="google-site-verification" content="{{ site.google_site_verification }}" />
+    {%- endif %}
+    {%- if site.bing_site_verification %}
+    <meta name="msvalidate.01" content="{{ site.bing_site_verification }}" />
+    {%- endif %}
     {%- include lang_alternates.html %}
+    <meta property="og:type" content="{{ page.og_type | default: 'website' }}" />
+    <meta property="og:site_name" content="PostTresor" />
+    <meta property="og:title" content="{{ page_title | escape }}" />
+    <meta property="og:description" content="{{ page_description | escape }}" />
+    <meta property="og:url" content="{{ canonical }}" />
+    <meta property="og:locale" content="{{ t.locale }}" />
+    <meta property="og:image" content="{{ og_image }}" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="{{ t.meta.image_alt | escape }}" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@inoxio" />
+    {%- if page.ref == "index" %}
+    {%- include jsonld.html %}
+    {%- endif %}
+    <link rel="preload" href="{{ '/assets/fonts/TitilliumWeb-300.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ '/assets/fonts/Exo-200.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="{{ '/assets/fonts/fa-solid-900.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin />
     <link rel="stylesheet" href="{{ '/assets/main.css' | relative_url }}" />
     <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" />
   </head>
 
-  <body>
+  <body id="top">
     <main>{{ content }}</main>
 
     {%- include footer.html -%}

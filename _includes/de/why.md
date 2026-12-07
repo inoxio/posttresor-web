@@ -1,5 +1,5 @@
 <section class="why" markdown="1">
-### Warum?
+## Warum?
 
 <div data-track="why/gobd" markdown="1">
 
@@ -18,19 +18,26 @@ und wurden mit dem BMF-Schreiben vom 28.11.2019 neu gefasst.
 
 Heutzutage zählt das Medium E-Mail zum Standard Kommunikationskanal, über das diverse
 betriebliche Abläufe in Unternehmen abgebildet werden. Aus den GoBD ergibt sich damit,
-dass auch E-Mails revisionssicher und GoBD-konform archiviert werden müssen. Diese Vorgabe ist
-nicht sonderlich neu. Jedoch endeten am 1.1.2017 die Übergangsfristen für die Gültigkeit der
-Grundsätze zur ordnungsmäßigen Führung und Aufbewahrung von Büchern, Aufzeichnungen und
-Unterlagen in elektronischer Form sowie zum Datenzugriff (GoBD). Seit diesem Stichtag handeln
-und bewerten deutsche Finanzbehörden nach diesen Grundsätzen.
+dass E-Mails mit der Funktion eines Handels- oder Geschäftsbriefs oder eines Buchungsbelegs
+sowie die zu deren Verständnis nötige Korrespondenz in elektronischer Form unveränderbar
+aufzubewahren sind, also revisionssicher und GoBD-konform archiviert werden müssen. Diese Vorgabe ist
+nicht sonderlich neu: Die GoBD gelten bereits seit dem 1.1.2015 und lösten damals die
+BMF-Schreiben vom 7.11.1995 und vom 16.7.2001 ab. Seit dem 1.1.2020 gilt die Fassung vom
+28.11.2019, seit dem 14.7.2025 in der jüngsten Änderung. Nach diesen Grundsätzen bewerten
+die Finanzbehörden die Aufbewahrung elektronischer Unterlagen.
 
 </div>
 
 <div data-track="why/einvoice" markdown="1">
 
-Hinzu kommt die E-Rechnung: Seit dem 1.1.2025 müssen Unternehmen in Deutschland strukturierte
-elektronische Rechnungen empfangen können. Rechnungen, die per E-Mail eingehen, sind im
-Originalformat aufzubewahren – ein Ausdruck oder ein reines Bild-Abbild genügt nicht. Die
+Hinzu kommt die E-Rechnung: Seit dem 1.1.2025 ist zwischen inländischen Unternehmern die
+elektronische Rechnung in einem strukturierten Format (z. B. XML-Datei oder hybrid als ZUGFeRD)
+vorgeschrieben; für die Ausstellung gelten Übergangsfristen bis Ende 2026 beziehungsweise 2027.
+Was per E-Mail eingeht, muss in dem Format aufbewahrt werden, in dem es empfangen wurde. Eine
+ausschließlich ausgedruckte Ablage genügt nicht. Auch das Umwandeln einer E-Mail, etwa in eine
+PDF-Datei, ist nur unter engen Voraussetzungen zulässig, weil dabei Angaben wie der Header
+verloren gehen können. Bei einer E-Rechnung ist der strukturierte Datenteil aufzubewahren; er
+darf nicht durch eine Umwandlung in ein Bildformat (z. B. TIFF) verloren gehen. Die
 Aufbewahrungsfrist für Buchungsbelege beträgt seit 2025 acht Jahre, für Handels- und
 Geschäftsbriefe sechs Jahre.
 
@@ -39,13 +46,18 @@ Geschäftsbriefe sechs Jahre.
 <div data-track="why/conclusion" markdown="1">
 
 Die Konsequenz daraus ist leicht ersichtlich: _E-Mail-Archivierung ist aus steuerrechtlicher
-Sicht für jeden Selbstständigen und Unternehmer verpflichtend._
+Sicht für jeden Selbstständigen und Unternehmer in dem Maße verpflichtend, dass die E-Mails
+(Handelsbriefe, Buchungsbelege und die zu deren Verständnis nötige Korrespondenz)
+ordnungsgemäß aufbewahrt werden müssen._
 
 Der inoxio Post*Tresor* ist ein Software-as-a-Service (SaaS), der Unternehmen eine fertige und
-vollständige E-Mail-Archivierungslösung zur Verfügung stellt. Er erfüllt dabei alle Anforderungen
-der GoBD. Überzeugen Sie sich von unseren und damit Ihren Vorteilen.
+vollständige E-Mail-Archivierungslösung zur Verfügung stellt. Er unterstützt Sie dabei, die
+Anforderungen der GoBD zu erfüllen. Die Verantwortung für die Ordnungsmäßigkeit des
+Gesamtverfahrens bleibt nach den GoBD beim Unternehmen. Überzeugen Sie sich von unseren und damit Ihren Vorteilen.
 
 
 </div>
+
+{% include to_top.html %}
 
 </section>

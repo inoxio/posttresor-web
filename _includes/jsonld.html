@@ -1,0 +1,71 @@
+{%- comment -%} Strukturierte Daten für die Startseite: Organisation, Website und Produkt mit Preisen (aus _data/plans.yml). {%- endcomment -%}
+{%- assign t = site.data.i18n[page.lang] -%}
+{%- assign p = t.plans -%}
+{%- assign d = site.data.plans -%}
+{%- assign home = t.prefix | append: "/" | absolute_url -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://inoxio.de/#organization",
+      "name": "inoxio Quality Services GmbH",
+      "url": "https://inoxio.de",
+      "logo": {{ '/assets/images/logo.png' | absolute_url | jsonify }},
+      "email": "posttresor@inoxio.de",
+      "telephone": "+49 361 4306456",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Anger 13",
+        "postalCode": "99084",
+        "addressLocality": "Erfurt",
+        "addressCountry": "DE"
+      },
+      "sameAs": [
+        "https://twitter.com/inoxio",
+        "http://www.facebook.com/pages/inoxio-Quality-Services-GmbH/130513677029511"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": {{ home | append: "#website" | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": "PostTresor",
+      "inLanguage": {{ page.lang | jsonify }},
+      "publisher": { "@id": "https://inoxio.de/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": {{ home | append: "#product" | jsonify }},
+      "name": "PostTresor",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": {{ t.meta.description | jsonify }},
+      "url": {{ home | jsonify }},
+      "image": {{ '/assets/images/og-image.png' | absolute_url | jsonify }},
+      "inLanguage": {{ page.lang | jsonify }},
+      "publisher": { "@id": "https://inoxio.de/#organization" },
+      "offers": [
+        {%- for plan in d.plans %}
+        {%- assign price = plan.price | replace: ",", "." %}
+        {%- if plan.to %}
+          {%- assign range = p.range_n | replace: "[from]", plan.from | replace: "[to]", plan.to %}
+        {%- else %}
+          {%- assign range = p.from_n | replace: "[n]", plan.from %}
+        {%- endif %}
+        {
+          "@type": "Offer",
+          "name": {{ plan.name | append: " – " | append: range | jsonify }},
+          "description": {{ p.per_mailbox | append: ", " | append: p.excl_vat | jsonify }},
+          "price": {{ price | jsonify }},
+          "priceCurrency": "EUR",
+          "eligibleCustomerType": "Business",
+          "url": {{ home | append: "#prices" | jsonify }}
+        }{% unless forloop.last %},{% endunless %}
+        {%- endfor %}
+      ]
+    }
+  ]
+}
+</script>

@@ -1,5 +1,5 @@
 <section class="teaser" markdown="1">
-# How do you actually archive your emails?
+# GoBD-compliant email archiving from the cloud
 
 _Legally compliant_, _audit-proof_ and _GoBD-compliant_ email archiving as
 software-as-a-service (SaaS). You benefit from availability, security

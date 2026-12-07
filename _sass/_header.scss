@@ -12,7 +12,7 @@ header {
     justify-content: space-between;
   }
 
-  h1 {
+  .logo {
     flex: 0 0 auto;
     margin: 0;
     font-family: "Exo", sans-serif;
@@ -182,6 +182,14 @@ header {
             }
           }
 
+          // aktuelle Seite: Unterstrich dauerhaft sichtbar
+          &[aria-current="page"] {
+            color: white;
+            &:after {
+              transform: scaleX(1);
+            }
+          }
+
           @include breakpoint(mobileonly) {
             display: block;
             margin: 0;
@@ -190,6 +198,9 @@ header {
             border-bottom: 1px solid rgba(255, 255, 255, 0.12);
             &:after {
               display: none;
+            }
+            &[aria-current="page"] {
+              color: $highlight_color;
             }
           }
         }
@@ -227,7 +238,7 @@ header {
   @media (min-width: 641px) and (max-width: 900px) {
     padding: 1em 1.2em;
 
-    h1 {
+    .logo {
       font-size: 36px;
       img {
         width: 46px;
