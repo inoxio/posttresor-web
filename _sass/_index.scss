@@ -397,6 +397,7 @@ section.benefit_overview {
 
   & > .container {
     margin: 1em auto;
+    max-width: 800px; // sechs Karten als 3 x 2
     padding-bottom: 2em;
     display: flex;
     flex-wrap: wrap;

@@ -1,6 +1,7 @@
 section.benefits {
   //text-align: center;
   width: 75%;
+  max-width: 860px; // gleiche Textbreite wie Ratgeber und FAQ auf der Startseite
   @include breakpoint(mobileonly) {
     width: 95%;
   }

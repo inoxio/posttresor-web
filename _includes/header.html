@@ -12,6 +12,8 @@
 {%- assign in_guides = false -%}
 {%- if page.ref == "guides" -%}{%- assign in_guides = true -%}{%- endif -%}
 {%- for g in site.data.guides[page.lang] -%}{%- if g.ref == page.ref -%}{%- assign in_guides = true -%}{%- endif -%}{%- endfor -%}
+{%- assign in_einvoice = false -%}
+{%- if page.ref contains "einvoice" -%}{%- assign in_einvoice = true -%}{%- assign in_guides = false -%}{%- endif -%}
 <header>
   <div class="logo">
     <a href="{{ t.prefix }}/"
@@ -22,9 +24,9 @@
   <label for="nav-toggle" class="nav-burger" aria-hidden="true"><span></span></label>
   <nav>
     <ul>
-      <li><a href="{{ t.prefix }}/"{% if page.ref == "index" %} aria-current="page"{% endif %}>{{ t.nav.home }}</a></li>
       <li><a href="{{ t.prefix }}/benefits"{% if page.ref == "benefits" %} aria-current="page"{% endif %}>{{ t.nav.benefits }}</a></li>
       <li><a href="{{ t.guides.url }}"{% if in_guides %} aria-current="page"{% endif %}>{{ t.nav.guides }}</a></li>
+      <li><a href="{{ t.nav.einvoice_url }}"{% if in_einvoice %} aria-current="page"{% endif %}>{{ t.nav.einvoice }}</a></li>
       <li><a href="{{ t.prefix }}/#prices">{{ t.nav.prices }}</a></li>
       <li><a href="{{ t.prefix }}/#contact">{{ t.nav.contact }}</a></li>
       <li class="lang"><a href="{{ switch_url }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.switch_title }}">{{ t.switch_code }}</a></li>

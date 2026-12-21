@@ -2,8 +2,8 @@
 layout: default
 ref: guides
 lang: de
-title: "Ratgeber zur E-Mail-Archivierung | PostTresor"
-description: "Ratgeber zu GoBD, Aufbewahrungsfristen und revisionssicherer E-Mail-Archivierung für Unternehmen."
+title: "Ratgeber zu E-Mail-Archivierung und E-Rechnung | PostTresor"
+description: "Ratgeber zu GoBD, Aufbewahrungsfristen, E-Rechnung (XRechnung, ZUGFeRD) und revisionssicherer E-Mail-Archivierung für Unternehmen."
 permalink: /ratgeber/
 ---
 

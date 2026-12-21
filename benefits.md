@@ -2,8 +2,8 @@
 layout: default
 ref: benefits
 lang: de
-title: "Vorteile der E-Mail-Archivierung aus der Cloud | PostTresor"
-description: "Keine Investitionen, keine Hardware, kein Betrieb: Die Vorteile von PostTresor gegenüber einem selbst betriebenen E-Mail-Archiv."
+title: "Vorteile des Cloud-Archivs für E-Mails und E-Rechnungen | PostTresor"
+description: "Keine Investitionen, keine Hardware, kein Betrieb, keine manuelle Ablage von E-Rechnungen: Die Vorteile von PostTresor gegenüber einem eigenen Archiv."
 permalink: /benefits
 ---
 

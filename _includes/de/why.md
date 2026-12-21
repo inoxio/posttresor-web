@@ -39,7 +39,9 @@ PDF-Datei, ist nur unter engen Voraussetzungen zulässig, weil dabei Angaben wie
 verloren gehen können. Bei einer E-Rechnung ist der strukturierte Datenteil aufzubewahren; er
 darf nicht durch eine Umwandlung in ein Bildformat (z. B. TIFF) verloren gehen. Die
 Aufbewahrungsfrist für Buchungsbelege beträgt seit 2025 acht Jahre, für Handels- und
-Geschäftsbriefe sechs Jahre.
+Geschäftsbriefe sechs Jahre. Wie der PostTresor E-Rechnungen aus dem E-Mail-Eingang automatisch
+erkennt und archiviert, lesen Sie im Ratgeber
+[E-Rechnung automatisch aus der E-Mail archivieren](/ratgeber/e-rechnung-automatisch-archivieren).
 
 </div>
 
