@@ -42,7 +42,9 @@ narrow conditions, because information such as the header can be lost. For an
 e-invoice, the structured data part must be retained; it must not be lost by
 converting it into an image format (e.g. TIFF). Since 2025, the retention period
 for accounting vouchers is eight years, and six years for commercial and business
-letters.
+letters. How PostTresor automatically detects and archives e-invoices from your inbox is
+described in the guide
+[Archiving e-invoices automatically from email](/en/guides/e-invoice-email-archiving).
 
 </div>
 

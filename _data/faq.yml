@@ -36,6 +36,19 @@ de:
       Nein. PostTresor ist ein reiner Software-as-a-Service. Bereitstellung, Betrieb und
       Wartung übernehmen wir. Technisch basiert die Lösung auf Benno MailArchiv und
       Amazon Web Services.
+  - q: Wie lange müssen E-Rechnungen aufbewahrt werden?
+    a: >-
+      Acht Jahre, ab dem Ende des Kalenderjahres, in dem die Rechnung ausgestellt wurde. Die
+      E-Rechnung ist im empfangenen Format aufzubewahren, der strukturierte Teil (XML) muss
+      unversehrt und maschinell auswertbar bleiben. Ein Ausdruck oder ein in ein Bildformat
+      umgewandeltes PDF genügt nicht. Mehr dazu im
+      <a href="/ratgeber/e-rechnung-aufbewahrung">Ratgeber zur E-Rechnung-Aufbewahrung</a>.
+  - q: Archiviert PostTresor E-Rechnungen automatisch aus dem E-Mail-Eingang?
+    a: >-
+      Ja. PostTresor archiviert eingehende E-Mails automatisch, erkennt E-Rechnungen
+      (XRechnung, ZUGFeRD) darin, prüft sie und legt sie mit Index und Aufbewahrungssperre
+      unveränderbar im Archiv ab. Das Original bleibt dabei unverändert. Den Ablauf beschreibt der Ratgeber
+      <a href="/ratgeber/e-rechnung-automatisch-archivieren">E-Rechnung automatisch aus der E-Mail archivieren</a>.
 en:
   - q: What does GoBD-compliant email archiving mean?
     a: >-
@@ -70,3 +83,15 @@ en:
       No. PostTresor is a pure software-as-a-service. We take care of provisioning, operation
       and maintenance. Technically the solution is based on Benno MailArchiv and Amazon Web
       Services.
+  - q: How long must e-invoices be retained in Germany?
+    a: >-
+      Eight years, from the end of the calendar year in which the invoice was issued. An
+      e-invoice must be kept in the format received, and its structured part (XML) must remain
+      intact and machine-readable. A printout or a PDF converted to an image format is not
+      enough. More in the <a href="/en/guides/e-invoice-retention">e-invoice retention guide</a>.
+  - q: Does PostTresor archive e-invoices automatically from the email inbox?
+    a: >-
+      Yes. PostTresor archives incoming emails automatically, recognises e-invoices
+      (XRechnung, ZUGFeRD) in them, validates them and stores them unalterably in the archive
+      with an index and a retention lock. The original stays unchanged. The process is described in
+      <a href="/en/guides/e-invoice-email-archiving">Archiving e-invoices automatically from email</a>.

@@ -2,14 +2,19 @@
 layout: default
 ref: index
 lang: de
-title: "GoBD-konforme E-Mail-Archivierung als Service | PostTresor"
-description: "E-Mail-Archivierung nach GoBD als Service: revisionssicher, in deutschen Rechenzentren, ohne Hardware und Investitionen. Betrieb und Backup inklusive."
+title: "E-Mail-Archivierung nach GoBD, auch für E-Rechnungen | PostTresor"
+description: "E-Mails und E-Rechnungen (XRechnung, ZUGFeRD) nach GoBD archivieren: revisionssicher, in deutschen Rechenzentren, ohne Hardware. Betrieb und Backup inklusive."
 ---
 
 <div class="teaserbg">
 
+<div class="hero-screen">
+
 {% include header.html %}
 {% include {{ page.lang }}/teaser.md %}
+
+</div>
+
 {% include {{ page.lang }}/keyfacts.html %}
 
 </div>

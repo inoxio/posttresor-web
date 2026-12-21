@@ -2,8 +2,8 @@
 layout: default
 ref: guides
 lang: en
-title: "Email Archiving Guides | PostTresor"
-description: "Guides on the GoBD, retention periods and audit-proof email archiving for businesses."
+title: "Guides on Email Archiving and E-Invoicing | PostTresor"
+description: "Guides on the GoBD, retention periods, e-invoicing (XRechnung, ZUGFeRD) and audit-proof email archiving for businesses."
 permalink: /en/guides/
 ---
 
