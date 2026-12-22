@@ -670,3 +670,189 @@ section.guides .all {
     }
   }
 }
+
+// "Warum?": Der Umschalter ist ein Kontrollkästchen, das nur am Handy sichtbar wird.
+section.why {
+  .why-toggle-input {
+    position: absolute;
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  .why-toggle {
+    display: none;
+  }
+}
+
+// Häufige Fragen als Akkordeon. Am Desktop sind alle Antworten offen (Attribut open),
+// am Handy schließt assets/site.js sie.
+section.faq details.item {
+  summary {
+    position: relative;
+    padding-right: 1.8em;
+    cursor: pointer;
+    list-style: none;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &:after {
+      content: "+";
+      position: absolute;
+      top: -0.1em;
+      right: 0;
+      font-size: 1.5em;
+      font-weight: 300;
+      line-height: 1.2;
+      color: $secondary_color;
+    }
+
+    h3 {
+      display: inline;
+      margin: 0;
+    }
+  }
+
+  &[open] summary {
+    margin-bottom: 0.5em;
+
+    &:after {
+      content: "\2212";
+    }
+  }
+}
+
+// Handy: weniger Text auf einmal, klarere Abgrenzung der Blöcke
+@include breakpoint(mobileonly) {
+  // Quick Points als kompakte Liste mit Trennlinien statt sechs großer Blöcke
+  section.keyfacts {
+    margin-bottom: 2em;
+
+    & > div {
+      margin: 0;
+      padding: 1.1em 0;
+      text-align: left;
+      font-size: 95%;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+
+      &:last-child {
+        border-bottom: 0;
+      }
+
+      h2 {
+        display: flex;
+        align-items: center;
+        gap: 0.7em;
+        margin: 0 0 0.4em;
+        font-size: 115%;
+        text-align: left;
+
+        i {
+          display: block;
+          flex: 0 0 1.6em;
+          margin: 0;
+          font-size: 130%;
+          text-align: center;
+        }
+      }
+    }
+  }
+
+  // "Warum?" gekürzt, der Rest klappt per Klick auf
+  section.why {
+    p {
+      margin: 0 0 1em;
+      font-size: 108%;
+      line-height: 1.6;
+    }
+
+    .why-body {
+      position: relative;
+      max-height: 27em;
+      overflow: hidden;
+
+      &:after {
+        content: "";
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 7em;
+        background: linear-gradient(to bottom, rgba(255, 255, 255, 0), #fff);
+        pointer-events: none;
+      }
+    }
+
+    .why-toggle-input:checked ~ .why-body {
+      max-height: none;
+
+      &:after {
+        display: none;
+      }
+    }
+
+    .why-toggle {
+      display: block;
+      width: max-content;
+      margin: 0.5em auto 0;
+      padding: 0.7em 1.6em;
+      font-weight: 600;
+      color: $main_color;
+      text-align: center;
+      cursor: pointer;
+      border: 2px solid $main_color;
+      border-radius: 999px;
+
+      .less {
+        display: none;
+      }
+    }
+
+    .why-toggle-input:checked ~ .why-toggle {
+      .more {
+        display: none;
+      }
+
+      .less {
+        display: inline;
+      }
+    }
+
+    .why-toggle-input:focus-visible ~ .why-toggle {
+      outline: 3px solid $highlight_color;
+      outline-offset: 2px;
+    }
+  }
+
+  // Vorteile: zwei Kacheln pro Zeile
+  section.benefit_overview > .container {
+    padding: 0 0.4em 2em;
+
+    a {
+      width: calc(50% - 1em);
+      max-width: none;
+      margin: 0.5em;
+      padding: 0.7em 0.6em 2.2em;
+      font-size: 90%;
+      hyphens: auto;
+
+      i {
+        font-size: 280%;
+      }
+
+      h3 {
+        font-size: 105%;
+      }
+    }
+  }
+
+  // Ratgeber: nur die ersten drei, der Rest steht hinter "Alle Ratgeber"
+  section.guides .cards .card:nth-child(n + 4) {
+    display: none;
+  }
+
+  section.faq .item {
+    padding: 0.9em 1em;
+  }
+}

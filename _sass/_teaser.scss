@@ -99,6 +99,23 @@ section.teaser {
 
   // Hinweis auf die E-Rechnungs-Archivierung: bewusst ohne Kasten, als
   // eigene Zeile zwischen Einleitungstext und Buttons
+  // Handy: weniger Textebenen im Hero. Die Frage und der zweite Teil des
+  // Einleitungstextes entfallen, Überschrift, ein Satz, Hinweis und Buttons bleiben.
+  @include breakpoint(mobileonly) {
+    .eyebrow {
+      display: none;
+    }
+
+    .more-text {
+      display: none;
+    }
+  }
+
+  // verhindert Zeilenumbrüche mitten in "E-Mails" und "E-Rechnungen"
+  .nowrap {
+    white-space: nowrap;
+  }
+
   .einvoice-pill {
     margin: clamp(1.4em, 4.5vh, 2.6em) auto 0;
     max-width: 34em;

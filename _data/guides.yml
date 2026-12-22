@@ -1,5 +1,17 @@
 # Ratgeber-Beiträge (Startseite und "Weitere Beiträge"). Die Seiten selbst liegen in ratgeber/ und en/guides/.
 de:
+  - ref: einvoice-retention
+    url: /ratgeber/e-rechnung-aufbewahrung
+    title: E-Rechnung aufbewahren und archivieren
+    text: Acht Jahre, Originalformat, unveränderbar und maschinell auswertbar. Das gilt für XRechnung und ZUGFeRD.
+  - ref: einvoice-workflow
+    url: /ratgeber/e-rechnung-automatisch-archivieren
+    title: E-Rechnung automatisch aus der E-Mail archivieren
+    text: So läuft es vom E-Mail-Eingang bis zur unveränderbaren Ablage mit Aufbewahrungssperre.
+  - ref: einvoice-formats
+    url: /ratgeber/e-rechnung-formate-pflicht
+    title: "E-Rechnung: Pflicht, Fristen und Formate"
+    text: Seit wann die E-Rechnungspflicht gilt, was XRechnung und ZUGFeRD unterscheidet und was keine E-Rechnung ist.
   - ref: gobd
     url: /ratgeber/gobd-email-archivierung
     title: GoBD und E-Mail-Archivierung
@@ -8,19 +20,20 @@ de:
     url: /ratgeber/aufbewahrungsfristen-emails
     title: Aufbewahrungsfristen für E-Mails
     text: Sechs, acht oder zehn Jahre? Fristen, Fristbeginn und was nach Ablauf mit den Daten passiert.
-  - ref: einvoice-retention
-    url: /ratgeber/e-rechnung-aufbewahrung
-    title: E-Rechnung aufbewahren und archivieren
-    text: Acht Jahre, Originalformat, unveränderbar und maschinell auswertbar. Das gilt für XRechnung und ZUGFeRD.
-  - ref: einvoice-formats
-    url: /ratgeber/e-rechnung-formate-pflicht
-    title: "E-Rechnung: Pflicht, Fristen und Formate"
-    text: Seit wann die E-Rechnungspflicht gilt, was XRechnung und ZUGFeRD unterscheidet und was keine E-Rechnung ist.
-  - ref: einvoice-workflow
-    url: /ratgeber/e-rechnung-automatisch-archivieren
-    title: E-Rechnung automatisch aus der E-Mail archivieren
-    text: So läuft es vom E-Mail-Eingang bis zur unveränderbaren Ablage mit Aufbewahrungssperre.
+
 en:
+  - ref: einvoice-retention
+    url: /en/guides/e-invoice-retention
+    title: Retaining and archiving e-invoices
+    text: Eight years, original format, unaltered and machine-readable. That applies to XRechnung and ZUGFeRD.
+  - ref: einvoice-workflow
+    url: /en/guides/e-invoice-email-archiving
+    title: Archiving e-invoices automatically from email
+    text: How it works from the email inbox to unalterable storage with a retention lock.
+  - ref: einvoice-formats
+    url: /en/guides/e-invoice-formats
+    title: "E-invoicing in Germany: mandate, deadlines and formats"
+    text: Since when the mandate applies, how XRechnung and ZUGFeRD differ and what is not an e-invoice.
   - ref: gobd
     url: /en/guides/gobd-email-archiving
     title: GoBD and email archiving
@@ -29,15 +42,3 @@ en:
     url: /en/guides/email-retention-periods
     title: Retention periods for emails
     text: Six, eight or ten years? Periods, start dates and what happens to the data afterwards.
-  - ref: einvoice-retention
-    url: /en/guides/e-invoice-retention
-    title: Retaining and archiving e-invoices
-    text: Eight years, original format, unaltered and machine-readable. That applies to XRechnung and ZUGFeRD.
-  - ref: einvoice-formats
-    url: /en/guides/e-invoice-formats
-    title: "E-invoicing in Germany: mandate, deadlines and formats"
-    text: Since when the mandate applies, how XRechnung and ZUGFeRD differ and what is not an e-invoice.
-  - ref: einvoice-workflow
-    url: /en/guides/e-invoice-email-archiving
-    title: Archiving e-invoices automatically from email
-    text: How it works from the email inbox to unalterable storage with a retention lock.

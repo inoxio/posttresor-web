@@ -70,7 +70,7 @@ de:
     made_with: "Made with ♥ and Jekyll"
     navigation: Navigation
     location: Erfurt, Deutschland
-    tagline: Revisionssichere Archivierung für E-Mails und E-Rechnungen, betrieben ausschließlich in Deutschland.
+    tagline: Revisionssichere Archivierung für <span class="nowrap">E-Mails</span> und <span class="nowrap">E-Rechnungen</span>, betrieben ausschließlich in Deutschland.
   notfound:
     eyebrow: Fehler 404
     title: Diese Seite haben wir nicht im Tresor gefunden.

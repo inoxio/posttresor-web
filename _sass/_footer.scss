@@ -1,4 +1,8 @@
 // Fußzeile im Stil von inoxio.de: dunkler Block, drei Spalten, untere Leiste mit Rechtlichem.
+.nowrap {
+  white-space: nowrap;
+}
+
 footer {
   margin: 3em auto 0;
   background: linear-gradient(to bottom, #1d1647, #150f26);
@@ -20,6 +24,10 @@ footer {
     max-width: $page_width;
     margin: 0 auto;
     padding: 3rem 1.5rem 1.5rem;
+
+    @include breakpoint(mobileonly) {
+      padding-top: 2.2rem;
+    }
 
     // feine Akzentlinie am oberen Rand
     &::before {
@@ -63,9 +71,24 @@ footer {
     gap: 2.5rem;
     grid-template-columns: 2fr 1fr 1fr;
 
+    // Handy: Marke über die volle Breite, Navigation und Kontakt nebeneinander
     @include breakpoint(mobileonly) {
-      grid-template-columns: 1fr;
-      gap: 2rem;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.8rem 1.2rem;
+
+      .brand {
+        grid-column: 1 / -1;
+        text-align: center;
+
+        p {
+          margin: 0.8rem auto 0;
+        }
+      }
+
+      li {
+        padding: 0.4rem 0;
+        overflow-wrap: anywhere;
+      }
     }
 
     .brand {
@@ -100,6 +123,22 @@ footer {
     margin-top: 3rem;
     padding-top: 1.5rem;
     border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    // Handy: Links oben, Copyright darunter, beides mittig
+    @include breakpoint(mobileonly) {
+      flex-direction: column-reverse;
+      align-items: center;
+      margin-top: 2rem;
+      text-align: center;
+
+      & > div {
+        font-size: 85%;
+      }
+
+      ul li {
+        padding: 0 0.7rem;
+      }
+    }
 
     ul li {
       display: inline;

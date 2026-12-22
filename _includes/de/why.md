@@ -1,6 +1,10 @@
 <section class="why" markdown="1">
 ## Warum?
 
+<input type="checkbox" id="why-toggle" class="why-toggle-input" markdown="0" />
+
+<div class="why-body" markdown="1">
+
 <div data-track="why/gobd" markdown="1">
 
 Das Bundesministerium der Finanzen (BMF) gibt steuerpflichtigen Selbstständigen und Unternehmern vor,
@@ -59,6 +63,10 @@ Gesamtverfahrens bleibt nach den GoBD beim Unternehmen. Überzeugen Sie sich von
 
 
 </div>
+
+</div>
+
+<label for="why-toggle" class="why-toggle" markdown="0"><span class="more">Weiterlesen »</span><span class="less">Weniger anzeigen</span></label>
 
 {% include to_top.html %}
 

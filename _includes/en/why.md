@@ -1,6 +1,10 @@
 <section class="why" markdown="1">
 ## Why?
 
+<input type="checkbox" id="why-toggle" class="why-toggle-input" markdown="0" />
+
+<div class="why-body" markdown="1">
+
 <div data-track="why/gobd" markdown="1">
 
 The German Federal Ministry of Finance (BMF) requires self-employed people and
@@ -62,6 +66,10 @@ overall process remains with the company. See for yourself our benefits, and thu
 
 
 </div>
+
+</div>
+
+<label for="why-toggle" class="why-toggle" markdown="0"><span class="more">Read more »</span><span class="less">Show less</span></label>
 
 {% include to_top.html %}
 

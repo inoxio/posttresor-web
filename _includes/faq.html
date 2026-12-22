@@ -4,10 +4,10 @@
   <h2><a name="faq">{{ t.faq.heading }}</a></h2>
   <div class="items">
     {%- for item in items %}
-    <div class="item" data-track="faq/{{ forloop.index }}">
-      <h3>{{ item.q }}</h3>
+    <details class="item" open data-track="faq/{{ forloop.index }}">
+      <summary><h3>{{ item.q }}</h3></summary>
       <p>{{ item.a }}</p>
-    </div>
+    </details>
     {%- endfor %}
   </div>
   {% include to_top.html %}
