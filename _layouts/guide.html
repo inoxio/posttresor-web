@@ -20,11 +20,7 @@ layout: default
     <p class="disclaimer">{{ t.guides.disclaimer }}</p>
   </article>
 
-  <article class="guide-cta">
-    <h2>{{ t.guides.cta_title }}</h2>
-    <p>{{ t.guides.cta_text }}</p>
-    <a class="button" href="{{ t.prefix }}/#contact">{{ t.guides.cta_button }}</a>
-  </article>
+  {% include cta_box.html %}
 
   <article>
     <h2>{{ t.guides.heading }}</h2>

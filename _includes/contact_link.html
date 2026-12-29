@@ -1,0 +1,9 @@
+{%- comment -%}
+  Kontakt-Link: öffnet das E-Mail-Programm mit einer Anfragenummer im Betreff.
+  Die Nummer erzeugt assets/site.js beim Laden der Seite; ohne JavaScript bleibt der Betreff ohne Nummer.
+  Parameter: label (Text), class (optional), kind ("reseller" für die Reseller-Anfrage).
+{%- endcomment -%}
+{%- assign cm = site.data.i18n[page.lang].contactmail -%}
+{%- assign subject = cm.subject -%}
+{%- if include.kind == "reseller" -%}{%- assign subject = cm.reseller_subject -%}{%- endif -%}
+<a{% if include.class %} class="{{ include.class }}"{% endif %} href="mailto:{{ site.email }}?subject={{ subject | uri_escape }}" data-contact-mail data-email="{{ site.email }}" data-subject="{{ subject | escape }}" data-ref-label="{{ cm.ref_label | escape }}">{{ include.label }}</a>

@@ -1,0 +1,7 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<article class="guide-cta">
+  <h2>{{ t.guides.cta_title }}</h2>
+  <p>{{ t.guides.cta_text }}</p>
+  {% include contact_link.html class="button" label=t.guides.cta_button %}
+  <a class="button order" href="{{ t.nav.order_url }}">{{ t.plans.order_button }}</a>
+</article>

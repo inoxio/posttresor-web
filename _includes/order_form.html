@@ -1,0 +1,206 @@
+{%- assign o = site.data.order[page.lang] -%}
+{%- assign endpoint = site.order_endpoint | default: "" -%}
+{%- assign d = site.data.plans -%}
+{%- assign en = false -%}{%- if page.lang == "en" -%}{%- assign en = true -%}{%- endif -%}
+{%- assign block_price = d.storage.block_price -%}
+{%- if en -%}{%- assign block_price = block_price | replace: ",", "." -%}{%- endif -%}
+<form class="order-form" id="order-form" novalidate
+  action="mailto:{{ site.email }}" method="post" enctype="text/plain"
+  data-lang="{{ page.lang }}" data-email="{{ site.email }}" data-endpoint="{{ endpoint }}" data-term="{{ d.term_months }}"
+  data-included-gb="{{ d.storage.included_gb }}" data-on-request="{{ d.on_request_from }}"
+  data-plans='[{% for p in d.plans %}{"name":"{{ p.name }}","from":{{ p.from }}{% if p.to %},"to":{{ p.to }}{% endif %},"price":"{{ p.price | replace: ",", "." }}"}{% unless forloop.last %},{% endunless %}{% endfor %}]'>
+
+  <p class="order-intro">{{ o.intro }}</p>
+  <p class="order-note">{{ o.required_hint }} {{ o.business_only }}</p>
+
+  <fieldset class="scope">
+    <legend>{{ o.scope.legend }}</legend>
+    <div class="choices">
+      <label class="choice">
+        <input type="radio" name="scope" value="mailboxes" checked data-text="{{ o.mail.scope_mailboxes }}" />
+        <span><strong>{{ o.scope.mailboxes }}</strong><small>{{ o.scope.mailboxes_hint }}</small></span>
+      </label>
+      <label class="choice">
+        <input type="radio" name="scope" value="domain" data-text="{{ o.mail.scope_domain }}" />
+        <span><strong>{{ o.scope.domain }}</strong><small>{{ o.scope.domain_hint }}</small></span>
+      </label>
+    </div>
+  </fieldset>
+
+  <fieldset class="scope-mailboxes" data-scope="mailboxes">
+    <legend>{{ o.mailboxes.legend }}</legend>
+    <div class="field">
+      <label for="f-count">{{ o.mailboxes.count }}</label>
+      <input id="f-count" name="count" type="number" min="1" step="1" inputmode="numeric" required data-m="scope" data-l="{{ o.mailboxes.count | remove: ' *' }}" />
+    </div>
+    <div class="field">
+      <label for="f-addresses">{{ o.mailboxes.addresses }}</label>
+      <textarea id="f-addresses" name="addresses" rows="4" data-m="scope" data-l="{{ o.mailboxes.addresses }}" data-multiline></textarea>
+      <small>{{ o.mailboxes.addresses_hint }}</small>
+    </div>
+  </fieldset>
+
+  <fieldset class="scope-domain" data-scope="domain" hidden disabled>
+    <legend>{{ o.domain.legend }}</legend>
+    <div class="field">
+      <label for="f-domains">{{ o.domain.domains }}</label>
+      <textarea id="f-domains" name="domains" rows="2" required data-m="scope" data-l="{{ o.domain.domains | remove: ' *' }}" data-multiline></textarea>
+      <small>{{ o.domain.domains_hint }}</small>
+    </div>
+    <div class="field">
+      <label for="f-dcount">{{ o.domain.count }}</label>
+      <input id="f-dcount" name="dcount" type="number" min="1" step="1" inputmode="numeric" required data-m="scope" data-l="{{ o.domain.count | remove: ' *' }}" />
+      <small>{{ o.domain.count_hint }}</small>
+    </div>
+    <label class="check"><input type="checkbox" name="shared" data-m="scope" data-l="{{ o.domain.shared }}" /> <span>{{ o.domain.shared }}</span></label>
+    <label class="check"><input type="checkbox" name="dns" data-m="scope" data-l="{{ o.domain.dns }}" /> <span>{{ o.domain.dns }}</span></label>
+  </fieldset>
+
+  <aside class="estimate" id="order-estimate" aria-live="polite" hidden
+    data-t-price="{{ o.estimate.price | escape }}" data-t-request="{{ o.estimate.request | escape }}"
+    data-t-domain="{{ o.estimate.domain | escape }}" data-t-note="{{ o.estimate.note | escape }}"
+    data-t-heading="{{ o.estimate.heading | escape }}"></aside>
+
+  <fieldset>
+    <legend>{{ o.setup.legend }}</legend>
+    <p class="import-note" data-only="mailboxes">{{ o.setup.import_note }}</p>
+    <div class="field" data-only="mailboxes">
+      <label for="f-system">{{ o.setup.system }}</label>
+      <select id="f-system" name="system" data-m="setup" data-l="{{ o.setup.system }}">
+        <option value=""></option>
+        {%- for opt in o.setup.system_options %}
+        <option>{{ opt }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+    <div class="field" data-only="domain" hidden>
+      <label for="f-system-domain">{{ o.setup.system_domain }}</label>
+      <select id="f-system-domain" name="system_domain" disabled data-m="setup" data-l="{{ o.setup.system_domain }}">
+        <option value=""></option>
+        {%- for opt in o.setup.system_domain_options %}
+        <option>{{ opt }}</option>
+        {%- endfor %}
+      </select>
+    </div>
+    <div class="field">
+      <label for="f-server">{{ o.setup.server }}</label>
+      <input id="f-server" name="server" type="text" maxlength="120" autocomplete="off" data-m="setup" data-l="{{ o.setup.server }}" />
+      <small>{{ o.setup.server_hint }}</small>
+    </div>
+    <div class="field">
+      <label for="f-gb">{{ o.setup.gb }}</label>
+      <input id="f-gb" name="gb" type="number" min="0" step="1" inputmode="numeric" data-m="setup" data-l="{{ o.setup.gb }} (GB)" />
+      <small>{{ o.setup.gb_hint }}</small>
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ o.company.legend }}</legend>
+    <div class="field">
+      <label for="f-company">{{ o.company.name }}</label>
+      <input id="f-company" name="company" type="text" autocomplete="organization" required data-m="company" data-l="{{ o.company.name | remove: ' *' }}" />
+    </div>
+    <div class="field">
+      <label for="f-street">{{ o.company.street }}</label>
+      <input id="f-street" name="street" type="text" autocomplete="street-address" required data-m="company" data-l="{{ o.company.street | remove: ' *' }}" />
+    </div>
+    <div class="field third">
+      <label for="f-zip">{{ o.company.zip }}</label>
+      <input id="f-zip" name="zip" type="text" autocomplete="postal-code" required data-m="company" data-l="{{ o.company.zip | remove: ' *' }}" />
+    </div>
+    <div class="field twothirds">
+      <label for="f-city">{{ o.company.city }}</label>
+      <input id="f-city" name="city" type="text" autocomplete="address-level2" required data-m="company" data-l="{{ o.company.city | remove: ' *' }}" />
+    </div>
+    <div class="field">
+      <label for="f-country">{{ o.company.country }}</label>
+      <input id="f-country" name="country" type="text" autocomplete="country-name" required value="{{ o.company.country_default }}" data-m="company" data-l="{{ o.company.country | remove: ' *' }}" />
+    </div>
+    <div class="field half">
+      <label for="f-vat">{{ o.company.vat }}</label>
+      <input id="f-vat" name="vat" type="text" maxlength="30" data-m="company" data-l="{{ o.company.vat }}" />
+      <small>{{ o.company.vat_hint }}</small>
+    </div>
+    <div class="field half">
+      <label for="f-invoice">{{ o.company.invoice_email }}</label>
+      <input id="f-invoice" name="invoice_email" type="email" autocomplete="off" data-m="company" data-l="{{ o.company.invoice_email }}" />
+      <small>{{ o.company.invoice_email_hint }}</small>
+    </div>
+    <div class="field">
+      <label for="f-ref">{{ o.company.reference }}</label>
+      <input id="f-ref" name="reference" type="text" maxlength="60" data-m="company" data-l="{{ o.company.reference }}" />
+    </div>
+  </fieldset>
+
+  <fieldset>
+    <legend>{{ o.contact.legend }}</legend>
+    <div class="field">
+      <label for="f-name">{{ o.contact.name }}</label>
+      <input id="f-name" name="name" type="text" autocomplete="name" required data-m="contact" data-l="{{ o.contact.name | remove: ' *' }}" />
+    </div>
+    <div class="field half">
+      <label for="f-email">{{ o.contact.email }}</label>
+      <input id="f-email" name="email" type="email" autocomplete="email" required data-m="contact" data-l="{{ o.contact.email | remove: ' *' }}" />
+    </div>
+    <div class="field half">
+      <label for="f-phone">{{ o.contact.phone }}</label>
+      <input id="f-phone" name="phone" type="tel" autocomplete="tel" data-m="contact" data-l="{{ o.contact.phone }}" />
+      <small>{{ o.contact.phone_hint }}</small>
+    </div>
+    <div class="field">
+      <label for="f-message">{{ o.message.label }}</label>
+      <textarea id="f-message" name="message" rows="4" data-m="message" data-l="{{ o.message.label }}" data-multiline></textarea>
+    </div>
+  </fieldset>
+
+  <fieldset class="start">
+    <legend>{{ o.setup.start_legend }}</legend>
+    <div class="field">
+      <label for="f-start">{{ o.setup.start }}</label>
+      <input id="f-start" name="start" type="text" maxlength="80" data-m="setup" data-l="{{ o.setup.start }}" />
+      <small>{{ o.setup.start_hint }}</small>
+    </div>
+  </fieldset>
+
+  <fieldset class="consent">
+    <legend>{{ o.consent.legend }}</legend>
+    <label class="check"><input type="checkbox" name="business" required /> <span>{{ o.consent.business }}</span></label>
+    <label class="check"><input type="checkbox" name="privacy" required /> <span>{{ o.consent.privacy }}</span></label>
+    <p class="order-note">{{ o.consent.avv }}</p>
+  </fieldset>
+
+  <div class="hp" aria-hidden="true">
+    <label for="f-website">Website</label>
+    <input id="f-website" name="url_confirm" type="text" tabindex="-1" autocomplete="off" />
+  </div>
+
+  <div class="submit-row">
+    <button type="submit" class="order-submit">{% if endpoint != "" %}{{ o.submit_direct }}{% else %}{{ o.submit }}{% endif %}</button>
+    <p class="order-note">{% if endpoint != "" %}{{ o.submit_hint_direct }}{% else %}{{ o.submit_hint }}{% endif %}</p>
+  </div>
+
+  <section class="order-result" id="order-result" hidden
+    data-t-yes="{{ o.mail.yes }}" data-t-no="{{ o.mail.no }}"
+    data-t-subject="{{ o.mail.subject | escape }}" data-t-greeting="{{ o.mail.greeting | escape }}"
+    data-t-reference="{{ o.mail.reference | escape }}" data-t-estimate="{{ o.mail.estimate | escape }}"
+    data-t-consents="{{ o.mail.consents | escape }}"
+    data-t-s-scope="{{ o.mail.sections.scope | escape }}" data-t-s-company="{{ o.mail.sections.company | escape }}"
+    data-t-s-contact="{{ o.mail.sections.contact | escape }}" data-t-s-setup="{{ o.mail.sections.setup | escape }}"
+    data-t-copied="{{ o.result.copied | escape }}" data-t-sent-heading="{{ o.result.sent_heading | escape }}" data-t-sent-text="{{ o.result.sent_text | escape }}" data-t-error="{{ o.result.error | escape }}" data-t-scope-label="{{ o.scope.legend | escape }}">
+    <h2 id="order-heading">{{ o.result.heading }}</h2>
+    <p id="order-lead">{{ o.result.text }}</p>
+    <p class="order-error" id="order-error" hidden></p>
+    <p class="ref">{{ o.result.reference }}: <strong id="order-ref"></strong></p>
+    <p class="order-note">{{ o.tracking_hint }}</p>
+    <div id="order-fallback">
+    <p>{{ o.result.fallback }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>:</p>
+    <textarea id="order-text" rows="10" readonly aria-label="{{ o.result.fallback }} {{ site.email }}"></textarea>
+    <p class="actions">
+      <button type="button" id="order-copy" class="order-secondary">{{ o.result.copy }}</button>
+      <a id="order-open" class="order-secondary" href="mailto:{{ site.email }}">{{ o.result.open_again }}</a>
+    </p>
+    </div>
+    <p class="actions"><button type="button" id="order-edit" class="order-secondary">{{ o.result.edit }}</button></p>
+  </section>
+</form>
+<script defer src="{{ '/assets/order.js' | relative_url }}"></script>

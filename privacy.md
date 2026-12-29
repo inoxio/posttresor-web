@@ -56,7 +56,19 @@ Wenn Sie uns per E-Mail oder Telefon kontaktieren, verarbeiten wir Ihre Angaben 
 
 Wir löschen Ihre Daten, sobald die Anfrage erledigt ist und keine gesetzlichen Aufbewahrungspflichten entgegenstehen.
 
-## 5. Ihre Rechte
+Wenn Sie über einen Link auf dieser Seite eine E-Mail an uns öffnen, ergänzt Ihr Browser eine zufällig erzeugte Anfragenummer in Betreff und Text. Sie gehört zu keiner Person und wird nur in die Nachricht eingefügt, die Sie selbst absenden.
+
+## 5. Bestellanfrage
+
+Über das Formular unter [/bestellen](/bestellen) können Sie eine unverbindliche Bestellanfrage für PostTresor stellen. Wir verarbeiten dabei die Angaben, die Sie eintragen: Firma und Rechnungsadresse, USt-IdNr., Rechnungs-E-Mail und eine Referenznummer Ihres Unternehmens (sofern angegeben), Name, E-Mail-Adresse und Telefonnummer der Ansprechperson sowie Angaben zum gewünschten Umfang (Anzahl der Postfächer oder Domain, E-Mail-Adressen, Provider, geschätztes Archivvolumen, gewünschter Start und Ihre Anmerkungen). Mit * gekennzeichnete Felder sind erforderlich, ohne sie können wir die Anfrage nicht bearbeiten.
+
+Beim Absenden erzeugt Ihr Browser eine zufällige Referenznummer, mit der wir Ihre Anfrage wiederfinden. Die Angaben werden an eine von uns betriebene Funktion bei Amazon Web Services (API Gateway und AWS Lambda, Rechenzentrum in Frankfurt am Main) übermittelt. Die Funktion prüft die Anfrage (unter anderem mit einem versteckten Feld und einer Mindestzeit zum Ausfüllen, um automatisierten Missbrauch zu erkennen) und leitet sie über den E-Mail-Dienst Amazon SES ebenfalls in Frankfurt als E-Mail an unser Postfach (posttresor@inoxio.de) weiter. Die Funktion speichert Ihre Angaben nicht. In ihrem Protokoll steht nur die Referenznummer. Die IP-Adresse wird beim Aufruf technisch bedingt von AWS verarbeitet, wir speichern sie nicht. Mit Amazon Web Services besteht ein Vertrag zur Auftragsverarbeitung. Außerdem zählen wir anonym mit Umami (siehe Abschnitt 3), ob und welche Art von Anfrage gesendet wurde, ohne Ihre Angaben.
+
+Rechtsgrundlage für die Bearbeitung Ihrer Anfrage ist Art. 6 Abs. 1 lit. b DS-GVO (vorvertragliche Maßnahmen auf Ihre Anfrage), für den Schutz vor Missbrauch Art. 6 Abs. 1 lit. f DS-GVO. Kommt kein Vertrag zustande, löschen wir Ihre Angaben, sobald die Anfrage erledigt ist. Kommt ein Vertrag zustande, bewahren wir die Angaben, die für die Abrechnung nötig sind, im Rahmen der gesetzlichen Aufbewahrungsfristen auf. Für die Archivierung selbst schließen wir mit Ihnen einen Vertrag zur Auftragsverarbeitung (Art. 28 DS-GVO) ab.
+
+Funktioniert das direkte Senden nicht, bietet Ihnen die Seite an, die Anfrage aus Ihrem E-Mail-Programm zu senden. Dann gilt Abschnitt 4.
+
+## 6. Ihre Rechte
 
 Sie haben gegenüber uns das Recht auf
 
@@ -69,7 +81,7 @@ Sie haben gegenüber uns das Recht auf
 
 Wenden Sie sich dazu an die oben genannte Adresse oder E-Mail.
 
-## 6. Beschwerderecht
+## 7. Beschwerderecht
 
 Sie haben das Recht, sich bei einer Datenschutz-Aufsichtsbehörde zu beschweren. Zuständig für uns ist der Thüringer Landesbeauftragte für den Datenschutz und die Informationsfreiheit ([tlfdi.de](https://tlfdi.de)).
 

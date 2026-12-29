@@ -4,6 +4,10 @@ de:
   switch_code: EN
   switch_title: English
   menu: Menü
+  contactmail:
+    subject: "Kontaktanfrage PostTresor"
+    reseller_subject: "Reseller-Anfrage PostTresor"
+    ref_label: "Anfragenummer"
   nav:
     home: HOME
     benefits: VORTEILE
@@ -12,6 +16,7 @@ de:
     einvoice_url: /ratgeber/e-rechnung-aufbewahrung
     prices: PREISE
     contact: KONTAKT
+    order_url: /bestellen
   meta:
     title: PostTresor – GoBD-konforme Archivierung für E-Mails und E-Rechnungen
     description: "PostTresor: rechtssichere, revisionssichere und GoBD-konforme Archivierung von E-Mails und E-Rechnungen (XRechnung, ZUGFeRD) als Software-as-a-Service – betrieben ausschließlich in Deutschland."
@@ -35,6 +40,7 @@ de:
     example_text: "[mb] Postfächer und [gb] GB Archiv: [mb] × [unit] EUR = [mbt] EUR, dazu [blocks] × [price] EUR Speicher über [incl] GB = [st] EUR. Zusammen [tot] EUR im Monat."
     excl_vat: alle Preise exkl. MwSt
     business_only: Dieses Angebot richtet sich ausschließlich an gewerbliche Kunden.
+    order_button: Jetzt bestellen
   stats:
     heading: In Zahlen
     emails: archivierte E-Mails
@@ -87,6 +93,10 @@ en:
   switch_code: DE
   switch_title: Deutsch
   menu: Menu
+  contactmail:
+    subject: "Enquiry PostTresor"
+    reseller_subject: "Reseller enquiry PostTresor"
+    ref_label: "Enquiry number"
   nav:
     home: HOME
     benefits: BENEFITS
@@ -95,6 +105,7 @@ en:
     einvoice_url: /en/guides/e-invoice-retention
     prices: PRICING
     contact: CONTACT
+    order_url: /en/order
   meta:
     title: PostTresor – GoBD-compliant archiving for emails and e-invoices
     description: "PostTresor: legally compliant, audit-proof and GoBD-compliant archiving of emails and e-invoices (XRechnung, ZUGFeRD) as software-as-a-service – operated exclusively in Germany."
@@ -118,6 +129,7 @@ en:
     example_text: "[mb] mailboxes and [gb] GB of archive: [mb] × EUR [unit] = EUR [mbt], plus [blocks] × EUR [price] for storage above [incl] GB = EUR [st]. Total EUR [tot] per month."
     excl_vat: all prices excl. VAT
     business_only: This offer is aimed exclusively at business customers.
+    order_button: Order now
   stats:
     heading: By the numbers
     emails: archived emails

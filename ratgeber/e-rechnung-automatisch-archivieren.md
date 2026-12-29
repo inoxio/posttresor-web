@@ -44,7 +44,7 @@ Die GoBD verlangen für jedes Datenverarbeitungssystem eine Verfahrensdokumentat
 3. **Haben Sie eine Verfahrensdokumentation?** Sie sollte um den Eingangsweg der E-Rechnungen ergänzt werden.
 4. **Stellen Sie selbst E-Rechnungen aus?** Auch ausgehende Rechnungen sind acht Jahre aufzubewahren. Bei einem Fakturierungsprogramm genügt es, wenn jederzeit ein inhaltlich identisches Mehrstück erzeugt werden kann (GoBD Rz. 76).
 
-Wenn Sie E-Rechnungen mit dem PostTresor archivieren möchten oder Anforderungen an den Ablauf haben, [sprechen Sie uns an](/#contact).
+Wenn Sie E-Rechnungen mit dem PostTresor archivieren möchten oder Anforderungen an den Ablauf haben, {% include contact_link.html label="sprechen Sie uns an" %}.
 
 ## Quellen
 
