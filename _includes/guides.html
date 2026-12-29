@@ -3,7 +3,8 @@
   <h2>{{ t.guides.heading }}</h2>
   <p class="intro">{{ t.guides.intro }}</p>
   <div class="cards">
-    {%- for g in site.data.guides[page.lang] %}
+    {%- assign sorted = site.data.guides[page.lang] | sort: 'date' | reverse %}
+    {%- for g in sorted %}
     <a class="card" href="{{ g.url }}" data-track="guides/{{ g.ref }}">
       <h3>{{ g.title }}</h3>
       <span>{{ g.text }}</span>

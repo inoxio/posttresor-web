@@ -74,6 +74,13 @@ section.benefits {
 section.benefits.guide {
   max-width: 860px;
 
+  .date {
+    margin: -0.8em 0 1.5em;
+    text-align: center;
+    font-size: 90%;
+    color: #666;
+  }
+
   .back-link {
     margin-top: 0;
   }
@@ -154,6 +161,63 @@ section.benefits.guide {
 // Ratgeber-Übersicht
 section.benefits.guide-index {
   max-width: 860px;
+
+  .toc {
+    margin: 3em 0 0;
+    padding-bottom: 2em;
+    border-bottom: 1px solid rgba(10, 0, 61, 0.15);
+    font-weight: 200;
+    font-size: 125%;
+    @include breakpoint(mobileonly) {
+      font-size: 110%;
+      margin: 2em 0 0;
+    }
+
+    // gleiche Überschrift wie die Artikel darunter
+    .toc-title {
+      margin: 0 0 0.8em;
+      font-size: 120%;
+      font-weight: 200;
+      color: $secondary_color;
+      @include breakpoint(mobileonly) {
+        text-align: center;
+      }
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 1.2em;
+      list-style: disc;
+    }
+
+    li {
+      padding: 0.2em 0;
+      line-height: 1.5;
+
+      &::marker {
+        color: $secondary_color;
+      }
+    }
+
+    a {
+      color: $main_color;
+      text-decoration: none;
+
+      &:hover {
+        text-decoration: underline;
+      }
+    }
+  }
+
+  article {
+    scroll-margin-top: 1em;
+  }
+
+  .date {
+    margin: 0 0 0.2em;
+    font-size: 85%;
+    color: #666;
+  }
 
   .lead {
     margin: -0.5em 0 2em;

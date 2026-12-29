@@ -3,8 +3,18 @@
   {% include back_link.html %}
   <h1>{{ t.guides.heading }}</h1>
   <p class="lead">{{ t.guides.intro }}</p>
-  {%- for g in site.data.guides[page.lang] %}
-  <article data-track="guides/{{ g.ref }}">
+  {%- assign sorted = site.data.guides[page.lang] | sort: 'date' | reverse %}
+  <nav class="toc" aria-label="{{ t.guides.toc }}">
+    <p class="toc-title">{{ t.guides.toc }}</p>
+    <ul>
+      {%- for g in sorted %}
+      <li><a href="#{{ g.ref }}">{{ g.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+  {%- for g in sorted %}
+  <article id="{{ g.ref }}" data-track="guides/{{ g.ref }}">
+    <p class="date"><time datetime="{{ g.date | date: '%Y-%m-%d' }}">{% include date_label.html date=g.date %}</time></p>
     <h2><a href="{{ g.url }}">{{ g.title }}</a></h2>
     <p>{{ g.text }}</p>
     <p><a class="more" href="{{ g.url }}">{{ t.guides.read_more }}</a></p>

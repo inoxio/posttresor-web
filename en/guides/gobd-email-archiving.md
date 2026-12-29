@@ -67,8 +67,6 @@ PostTresor archives emails as a software-as-a-service automatically and exclusiv
 
 ## Sources
 
-Checked on 7 December 2026. The margin numbers were compared word for word against the following sources.
-
 - BMF circular of 28.11.2019 as amended on 11.3.2024 and 14.7.2025: [AO-Handbuch, Annex 33](https://ao.bundesfinanzministerium.de/ao/2026/Anhaenge/BMF-Schreiben-und-gleichlautende-Laendererlasse/Anhang-33/inhalt.html)
 - BMF circular of 14.7.2025 (2nd amendment): [page on bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html) and [PDF](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)
 - [Section 146 AO](https://www.gesetze-im-internet.de/ao_1977/__146.html), [section 147 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html), [section 162 AO](https://www.gesetze-im-internet.de/ao_1977/__162.html)

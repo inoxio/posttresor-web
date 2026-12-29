@@ -3,11 +3,13 @@ layout: guide
 ref: einvoice-formats
 lang: de
 permalink: /ratgeber/e-rechnung-formate-pflicht
-title: "E-Rechnung: Pflicht, Formate, XRechnung und ZUGFeRD | PostTresor"
+title: "E-Rechnung: Pflicht, Formate, ZUGFeRD | PostTresor"
 headline: "E-Rechnung: Pflicht, Fristen und zulässige Formate (XRechnung, ZUGFeRD)"
-description: "Seit 2025 gilt die E-Rechnungspflicht im B2B. Welche Formate zulässig sind (XRechnung, ZUGFeRD ab 2.0.1), welche Fristen gelten und was keine E-Rechnung ist."
+description: "Seit 2025 gilt die E-Rechnungspflicht im B2B. Zulässige Formate (XRechnung, ZUGFeRD ab 2.0.1), Fristen und was keine E-Rechnung ist."
 og_type: article
 published: 2026-12-21
+modified: 2026-12-29
+last_modified_at: 2026-12-29
 ---
 
 Eine E-Rechnung ist eine Rechnung, die in einem **strukturierten elektronischen Format** ausgestellt, übermittelt und empfangen wird und die elektronische Verarbeitung ermöglicht (§ 14 Abs. 1 Satz 3 UStG). Ein PDF, das nur wie eine Rechnung aussieht, ist **keine** E-Rechnung. Dieser Beitrag erklärt, wann die Pflicht gilt und welche Formate zulässig sind. Wie Sie E-Rechnungen aufbewahren müssen, steht im Beitrag [E-Rechnung aufbewahren und archivieren](/ratgeber/e-rechnung-aufbewahrung).
@@ -22,7 +24,7 @@ Die E-Rechnung ist seit dem 1. Januar 2025 zwischen inländischen Unternehmern v
 | 1.1.2027 bis 31.12.2027 | Papier oder anderes Format weiterhin erlaubt, wenn der Gesamtumsatz des Ausstellers im Vorjahr höchstens 800.000 € betrug. Auch EDI-Rechnungen sind mit Zustimmung des Empfängers noch möglich. | E-Rechnung muss empfangen werden können |
 | ab 1.1.2028 | E-Rechnung für alle | E-Rechnung muss empfangen werden können |
 
-Der **Empfang** einer E-Rechnung muss seit dem 1. Januar 2025 möglich sein. Dafür genügt ein normales E-Mail-Postfach, ein gesondertes Postfach ist nicht erforderlich. Das gilt auch für Kleinunternehmer (UStAE Abschn. 14.1 Abs. 5). Die Ausstellung einer E-Rechnung an einen inländischen Unternehmer bedarf nicht der Zustimmung des Empfängers (Abschn. 14.1 Abs. 4).
+Der **Empfang** einer E-Rechnung muss seit dem 1. Januar 2025 möglich sein. Dafür genügt ein normales E-Mail-Postfach, ein gesondertes Postfach ist nicht erforderlich. Das gilt auch für Kleinunternehmer (UStAE Abschn. 14.1 Abs. 5). Mehr dazu in [E-Rechnung empfangen](/ratgeber/e-rechnung-empfangen). Die Ausstellung einer E-Rechnung an einen inländischen Unternehmer bedarf nicht der Zustimmung des Empfängers (Abschn. 14.1 Abs. 4).
 
 Die Pflicht gilt auch für Gutschriften, für Rechnungen nach § 13b UStG zwischen inländischen Unternehmern und für Rechnungen an Unternehmer, die nur steuerfreie Umsätze ausführen (BMF-Schreiben vom 15.10.2025, Rn. 17).
 
@@ -35,11 +37,11 @@ Zulässig ist jedes strukturierte Format, das der europäischen Norm **EN 16931*
 | Format | Art | Hinweise |
 |---|---|---|
 | **XRechnung** | rein strukturiert (XML) | Nationaler Standard auf Basis der EN 16931. Für das menschliche Auge nicht geeignet, die Darstellung erledigt eine Visualisierungsanwendung. |
-| **ZUGFeRD** ab Version 2.0.1 | hybrid: PDF mit eingebettetem XML | Zulässig sind alle Profile außer **MINIMUM** und **BASIC-WL**. Das eingebettete XML ist führend, bei Abweichungen geht es dem PDF-Bild vor. |
+| **ZUGFeRD** (französisch: Factur-X) ab Version 2.0.1 | hybrid: PDF mit eingebettetem XML | Zulässig sind alle Profile außer **MINIMUM** und **BASIC-WL**. Das eingebettete XML ist führend, bei Abweichungen geht es dem PDF-Bild vor. |
 | Weitere europäische Formate nach EN 16931 | je nach Format | Die Verwendung ist nicht auf nationale Formate beschränkt. Welches zulässige Format gilt, klären die Vertragsparteien. |
 | Vereinbarte Formate, z. B. **EDI** | strukturiert | Zulässig, wenn sich die nach dem UStG erforderlichen Angaben richtig und vollständig in ein EN-16931-konformes oder dazu interoperables Format übertragen lassen. |
 
-Ob eine Datei die EN 16931 erfüllt, lässt sich mit einer geeigneten Validierungsanwendung prüfen (Abschn. 14.1 Abs. 13).
+Ob eine Datei die EN 16931 erfüllt, lässt sich mit einer geeigneten Validierungsanwendung prüfen (Abschn. 14.1 Abs. 13). Die Unterschiede zwischen XRechnung und ZUGFeRD beschreibt der Beitrag [XRechnung oder ZUGFeRD (Factur-X)](/ratgeber/xrechnung-zugferd-unterschied).
 
 ## Was ist keine E-Rechnung?
 
@@ -59,8 +61,6 @@ Das Gesetz schreibt keinen Übermittlungsweg vor. E-Rechnungen können per E-Mai
 Jedes dieser Formate ist unverändert aufzubewahren, die XML-Daten sind der maßgebliche Teil. Die Anforderungen im Einzelnen stehen im Beitrag [E-Rechnung aufbewahren und archivieren](/ratgeber/e-rechnung-aufbewahrung). Wie der PostTresor E-Rechnungen automatisch aus Ihrem E-Mail-Eingang ins Archiv übernimmt, beschreibt der Beitrag [E-Rechnung automatisch aus der E-Mail archivieren](/ratgeber/e-rechnung-automatisch-archivieren).
 
 ## Quellen
-
-Geprüft am 21. Dezember 2026.
 
 - BMF-Schreiben vom 15.10.2025 (Rn. 6a, 6b, 17, 22; Abschn. 14.1 und 14.4 UStAE): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-10-15-einfuehrung-obligatorische-e-rechnung.pdf?__blob=publicationFile&v=5)
 - BMF-Schreiben vom 15.10.2026, ergänzende Regelungen (Rn. 22, 23): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2026-10-15-obligatorische-elektronische-rechnung.pdf?__blob=publicationFile)

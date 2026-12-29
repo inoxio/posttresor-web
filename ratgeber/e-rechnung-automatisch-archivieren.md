@@ -3,7 +3,7 @@ layout: guide
 ref: einvoice-workflow
 lang: de
 permalink: /ratgeber/e-rechnung-automatisch-archivieren
-title: "E-Rechnung automatisch aus der E-Mail archivieren | PostTresor"
+title: "E-Rechnung automatisch aus E-Mail archivieren | PostTresor"
 headline: "E-Rechnung automatisch aus der E-Mail archivieren: So funktioniert es"
 description: "Der PostTresor erkennt E-Rechnungen (XRechnung, ZUGFeRD) direkt im E-Mail-Eingang, prüft sie und archiviert sie unveränderbar für 8 Jahre."
 og_type: article
@@ -48,7 +48,7 @@ Wenn Sie E-Rechnungen mit dem PostTresor archivieren möchten oder Anforderungen
 
 ## Quellen
 
-Geprüft am 21. Dezember 2026. Die Zuordnung der Schritte zu den Anforderungen ist unsere Einschätzung auf Basis der folgenden Quellen.
+Die Zuordnung der Schritte zu den Anforderungen ist unsere Einschätzung auf Basis der folgenden Quellen.
 
 - BMF-Schreiben vom 15.10.2025 (Rn. 6a, 35a, 60; UStAE Abschn. 14.1, 14.4, 14b.1): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-10-15-einfuehrung-obligatorische-e-rechnung.pdf?__blob=publicationFile&v=5)
 - BMF-Schreiben vom 14.7.2025 (GoBD, 2. Änderung): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)

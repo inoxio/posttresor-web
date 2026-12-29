@@ -48,7 +48,7 @@ If you would like to archive e-invoices with PostTresor, or you have requirement
 
 ## Sources
 
-Checked on 21 December 2026. Mapping the steps to the requirements is our assessment based on the following sources.
+Mapping the steps to the requirements is our assessment based on the following sources.
 
 - BMF circular of 15 Oct 2025 (nos. 6a, 35a, 60; UStAE sections 14.1, 14.4, 14b.1): [PDF at bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-10-15-einfuehrung-obligatorische-e-rechnung.pdf?__blob=publicationFile&v=5)
 - BMF circular of 14 Jul 2025 (GoBD, 2nd amendment): [PDF at bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)

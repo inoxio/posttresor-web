@@ -60,6 +60,10 @@ de:
     eyebrow: Ratgeber
     intro: Antworten zu GoBD, Aufbewahrungsfristen, E-Rechnung und revisionssicherer E-Mail-Archivierung.
     read_more: "Weiterlesen »"
+    updated: Aktualisiert
+    toc: Übersicht
+    faq_heading: Häufige Fragen
+    months: [Januar, Februar, März, April, Mai, Juni, Juli, August, September, Oktober, November, Dezember]
     disclaimer: "Dieser Beitrag dient der allgemeinen Information und ersetzt keine Rechts- oder Steuerberatung."
     cta_title: PostTresor ausprobieren
     cta_text: Wir beraten Sie gern zur Archivierung Ihrer E-Mails und E-Rechnungen.
@@ -139,6 +143,10 @@ en:
     eyebrow: Guide
     intro: Answers on GoBD, retention periods, e-invoicing and audit-proof email archiving.
     read_more: "Read more »"
+    updated: Updated
+    toc: Overview
+    faq_heading: Frequently asked questions
+    months: [January, February, March, April, May, June, July, August, September, October, November, December]
     disclaimer: "This article is for general information only and is not legal or tax advice."
     cta_title: Try PostTresor
     cta_text: We are happy to advise you on archiving your emails and e-invoices.
