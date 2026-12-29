@@ -856,3 +856,30 @@ section.faq details.item {
     padding: 0.9em 1em;
   }
 }
+
+// Bestellen-Button unter den Preisen
+section.plans p.plans-order {
+  max-width: none;
+  margin: 2em auto 1.5em; // auto: sonst sitzt der Button links (die Absatzregeln der Preise setzen den Rand)
+  padding: 0;
+  text-align: center;
+
+  .button {
+    display: inline-block;
+    padding: 0.8em 2.4em;
+    font-size: 110%;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    color: white;
+    background: $secondary_color;
+    border-radius: 999px;
+    box-shadow: 0 6px 16px rgba(232, 74, 97, 0.35);
+    transition: transform 0.2s, box-shadow 0.2s;
+
+    &:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(232, 74, 97, 0.45);
+    }
+  }
+}

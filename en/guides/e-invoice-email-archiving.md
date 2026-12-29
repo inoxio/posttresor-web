@@ -44,7 +44,7 @@ The GoBD require process documentation (*Verfahrensdokumentation*) for every dat
 3. **Do you have process documentation?** It should be extended with the inbound route of e-invoices.
 4. **Do you issue e-invoices yourself?** Outgoing invoices must also be kept for eight years. With an invoicing program it is enough if a content-identical duplicate can be produced at any time (GoBD Rz. 76).
 
-If you would like to archive e-invoices with PostTresor, or you have requirements for the process, [get in touch](/en/#contact).
+If you would like to archive e-invoices with PostTresor, or you have requirements for the process, {% include contact_link.html label="get in touch" %}.
 
 ## Sources
 

@@ -57,7 +57,19 @@ If you contact us by email or phone, we process your details (for example name, 
 
 We delete your data as soon as the enquiry has been dealt with and no statutory retention obligations prevent this.
 
-## 5. Your rights
+If you open an email to us through a link on this website, your browser adds a randomly generated enquiry number to the subject and text. It does not belong to any person and is only inserted into the message that you send yourself.
+
+## 5. Order request
+
+You can submit a non-binding order request for PostTresor using the form at [/en/order](/en/order). We process the details that you enter: company and billing address, VAT ID, invoice email and a reference number of your company (if provided), name, email address and phone number of the contact person, and details of the scope you want (number of mailboxes or domain, email addresses, provider, estimated archive volume, desired start and your comments). Fields marked * are required; without them we cannot process the request.
+
+When you submit, your browser generates a random reference number that we use to find your request again. The details are transmitted to a function that we operate at Amazon Web Services (API Gateway and AWS Lambda, data centre in Frankfurt am Main). The function checks the request (among other things with a hidden field and a minimum time to fill in the form, to detect automated abuse) and forwards it as an email to our mailbox (posttresor@inoxio.de) through the email service Amazon SES, also in Frankfurt. The function does not store your details. Its log only contains the reference number. AWS processes the IP address when the function is called, for technical reasons; we do not store it. We have a data processing agreement with Amazon Web Services. In addition, we count anonymously with Umami (see section 3) whether and what kind of request was sent, without your details.
+
+The legal basis for processing your request is Art. 6(1)(b) GDPR (pre-contractual measures at your request), and for protection against abuse Art. 6(1)(f) GDPR. If no contract is concluded, we delete your details as soon as the request has been dealt with. If a contract is concluded, we keep the details needed for billing within the statutory retention periods. For the archiving itself, we conclude a data processing agreement (Art. 28 GDPR) with you.
+
+If sending directly does not work, the website offers to send the request from your email program. Section 4 then applies.
+
+## 6. Your rights
 
 You have the right to request from us
 
@@ -70,7 +82,7 @@ You have the right to request from us
 
 To do so, please contact the address or email given above.
 
-## 6. Right to lodge a complaint
+## 7. Right to lodge a complaint
 
 You have the right to lodge a complaint with a data protection supervisory authority. The authority responsible for us is the Thuringian State Commissioner for Data Protection and Freedom of Information ([tlfdi.de](https://tlfdi.de)).
 

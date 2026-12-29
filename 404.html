@@ -18,7 +18,7 @@ permalink: /404.html
     <p>{{ de.text }}</p>
     <div class="cta">
       <a class="button primary" href="/">{{ de.home }}</a>
-      <a class="button" href="/#contact">{{ de.contact }}</a>
+      {% include contact_link.html class="button" label=de.contact %}
     </div>
     <p class="english" lang="en">
       {{ en.title }}

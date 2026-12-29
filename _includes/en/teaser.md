@@ -11,8 +11,8 @@ maintenance.</span>
 <p class="einvoice-pill" data-track="hero/einvoice-teaser" markdown="0"><a href="/en/guides/e-invoice-email-archiving"><span class="badge">New</span> <strong>E-invoices:</strong> archive XRechnung and ZUGFeRD straight from your inbox, unalterable for 8 years <span aria-hidden="true">»</span></a></p>
 
 <div class="cta" markdown="0">
-  <a class="button primary" href="/en/#prices">View pricing</a>
-  <a class="button" href="/en/#contact">Get in touch</a>
+  <a class="button primary" href="/en/order">Order now</a>
+  <a class="button" href="/en/#prices">View pricing</a>
 </div>
 <div data-track="hero/scroll" markdown="0"><a class="scroll-hint" href="#keyfacts" aria-label="Scroll to the key facts"><i class="fas fa-chevron-down"></i></a></div>
 </section>

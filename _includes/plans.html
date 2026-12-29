@@ -38,7 +38,7 @@
     {%- endfor %}
   </ul>
 
-  <p class="reseller-note" data-track="plans/reseller">{{ p.reseller_text }} <a href="{{ t.prefix }}/#contact">{{ p.reseller_link }}</a></p>
+  <p class="reseller-note" data-track="plans/reseller">{{ p.reseller_text }} {% include contact_link.html kind="reseller" label=p.reseller_link %}</p>
 
   <h3 class="rules-heading">{{ p.rules_heading }}</h3>
   <div class="plan-rules" data-track="plans/rules">
@@ -59,6 +59,8 @@
   <p class="plan-example" data-track="plans/example"><strong>{{ p.example_title }}:</strong>
     {{ p.example_text | replace: "[mb]", d.example.mailboxes | replace: "[gb]", d.example.gb | replace: "[unit]", unit | replace: "[mbt]", ex_mbt | replace: "[blocks]", d.example.storage_blocks | replace: "[price]", block_price | replace: "[incl]", d.storage.included_gb | replace: "[st]", ex_st | replace: "[tot]", ex_tot }}
   </p>
+
+  <p class="plans-order" data-track="plans/order"><a class="button" href="{{ t.nav.order_url }}">{{ p.order_button }}</a></p>
 
   <div class="exclmwst">{{ p.excl_vat }}</div>
   <div class="exclmwst">{{ p.business_only }}</div>

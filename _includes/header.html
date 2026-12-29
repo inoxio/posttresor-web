@@ -28,7 +28,7 @@
       <li><a href="{{ t.guides.url }}"{% if in_guides %} aria-current="page"{% endif %}>{{ t.nav.guides }}</a></li>
       <li><a href="{{ t.nav.einvoice_url }}"{% if in_einvoice %} aria-current="page"{% endif %}>{{ t.nav.einvoice }}</a></li>
       <li><a href="{{ t.prefix }}/#prices">{{ t.nav.prices }}</a></li>
-      <li><a href="{{ t.prefix }}/#contact">{{ t.nav.contact }}</a></li>
+      <li>{% include contact_link.html label=t.nav.contact %}</li>
       <li class="lang"><a href="{{ switch_url }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t.switch_title }}">{{ t.switch_code }}</a></li>
     </ul>
   </nav>

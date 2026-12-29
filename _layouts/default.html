@@ -47,7 +47,8 @@
     <link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}" />
   </head>
 
-  <body id="top">
+  {%- assign cm = t.contactmail %}
+  <body id="top" data-email="{{ site.email }}" data-subject="{{ cm.subject | escape }}" data-ref-label="{{ cm.ref_label | escape }}">
     <main>{{ content }}</main>
 
     {%- include footer.html -%}

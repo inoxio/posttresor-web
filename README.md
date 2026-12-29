@@ -35,6 +35,19 @@ Sprachumschalter im Menü die jeweils andere Fassung.
 
 Wer einen Text ändert, muss ihn in beiden Sprachen anpassen.
 
+## Bestellanfrage
+
+Das Formular unter `/bestellen` (`/en/order`) nimmt Anfragen für einzelne Postfächer oder ganze Domains auf.
+
+- **Seiten:** `bestellen.html`, `en/order.html`; Formular in `_includes/order_form.html`, Logik in `assets/order.js`, Stil in `_sass/_order.scss`.
+- **Texte:** `_data/order.yml` (je Sprache); Preisstufen und Speicher kommen aus `_data/plans.yml`, daraus rechnet das Formular die Preisindikation.
+- **Versand:** Ist `order_endpoint` in `_config.yml` gesetzt, sendet das Formular direkt an die AWS-Funktion (Repo `aws-infrastructure`,
+  Modul `posttresor-order-form`, Output `posttresor_order_form_endpoint`; erlaubt ist nur `https://www.posttresor.de`, lokal läuft der Versand deshalb nicht).
+  Bei leerem `order_endpoint` oder einem Fehler öffnet es stattdessen das E-Mail-Programm (`mailto:`).
+- **Referenznummer:** Der Browser erzeugt sie (`PT-JJJJMMTT-XXXX`) und schreibt sie in Betreff und Text.
+- **Kontakt-Links:** Jeder `mailto:`-Link an `posttresor@inoxio.de` bekommt per `assets/site.js` eine Anfragenummer im Betreff
+  (ausgenommen die Bestellseite). Neue Kontakt-Buttons mit `{% raw %}{% include contact_link.html label="…" %}{% endraw %}` einbinden.
+
 ## Suchmaschinenoptimierung
 
 - Titel und Beschreibung stehen je Seite im Front Matter (`title`, `description`); `_layouts/default.html` erzeugt daraus Canonical, Open Graph und Twitter-Card.
