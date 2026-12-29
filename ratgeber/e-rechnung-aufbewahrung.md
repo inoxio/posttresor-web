@@ -3,7 +3,7 @@ layout: guide
 ref: einvoice-retention
 lang: de
 permalink: /ratgeber/e-rechnung-aufbewahrung
-title: "E-Rechnung aufbewahren: 8 Jahre Frist, Pflichten | PostTresor"
+title: "E-Rechnung aufbewahren: 8 Jahre, Pflichten | PostTresor"
 headline: "E-Rechnung aufbewahren und archivieren: Das gilt seit 2025"
 description: "E-Rechnungen sind 8 Jahre im Originalformat, unverändert und maschinell auswertbar aufzubewahren. Anforderungen nach UStG und GoBD mit Fundstellen."
 og_type: article
@@ -56,8 +56,6 @@ Eine Rechnung vom 15. März 2026 ist acht Jahre aufzubewahren. Die Frist beginnt
 Die meisten E-Rechnungen kommen per E-Mail, denn dafür genügt nach dem BMF ein normales Postfach (UStAE Abschn. 14.1 Abs. 5). Genau dort liegt das Problem. Die Rechnung steckt als Anhang in einem Postfach, das sich verändern lässt. Der PostTresor archiviert Ihre eingehenden E-Mails automatisch, erkennt E-Rechnungen darin, prüft sie und legt sie mit Aufbewahrungssperre unveränderbar ab. Den Ablauf beschreiben wir im Beitrag [E-Rechnung automatisch aus der E-Mail archivieren](/ratgeber/e-rechnung-automatisch-archivieren).
 
 ## Quellen
-
-Geprüft am 21. Dezember 2026. Die Fundstellen wurden gegen die folgenden Quellen abgeglichen.
 
 - BMF-Schreiben vom 15.10.2025 zur Einführung der obligatorischen elektronischen Rechnung (Rn. 60, 61, Änderungen der UStAE-Abschnitte 14.1, 14.4 und 14b.1): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-10-15-einfuehrung-obligatorische-e-rechnung.pdf?__blob=publicationFile&v=5)
 - BMF-Schreiben vom 14.7.2025 (GoBD, 2. Änderung; Rz. 76, 118, 119, 125, 131): [PDF auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)

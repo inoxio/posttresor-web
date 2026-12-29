@@ -1,0 +1,6 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<h2>{{ t.guides.faq_heading }}</h2>
+{% for item in page.faq %}
+<h3>{{ item.q }}</h3>
+{{ item.a | markdownify }}
+{% endfor %}

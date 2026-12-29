@@ -5,7 +5,7 @@ lang: de
 permalink: /ratgeber/aufbewahrungsfristen-emails
 title: "Aufbewahrungsfristen für E-Mails im Überblick | PostTresor"
 headline: "Aufbewahrungsfristen für E-Mails: 6, 8 oder 10 Jahre?"
-description: "Wie lange E-Mails aufbewahrt werden müssen: Fristen für Rechnungen und Geschäftsbriefe, Fristbeginn, Ablaufhemmung und Löschung nach der DSGVO – mit Fundstellen."
+description: "Wie lange E-Mails aufbewahrt werden müssen: Fristen für Rechnungen und Geschäftsbriefe, Fristbeginn, Ablaufhemmung und DSGVO-Löschung, mit Fundstellen."
 og_type: article
 published: 2026-12-07
 ---
@@ -58,7 +58,7 @@ Der PostTresor archiviert E-Mails und hält sie über die Aufbewahrungsfrist hin
 
 ## Quellen
 
-Geprüft am 7. Dezember 2026. Die Wortlaute wurden gegen die folgenden Quellen abgeglichen. Die DSGVO-Artikel wurden auf [dsgvo-gesetz.de](https://dsgvo-gesetz.de/) gelesen, die amtliche Fassung steht im [Amtsblatt der EU](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
+Die DSGVO-Artikel wurden auf [dsgvo-gesetz.de](https://dsgvo-gesetz.de/) gelesen, die amtliche Fassung steht im [Amtsblatt der EU](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
 
 - [§ 147 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html)
 - [§ 257 HGB](https://www.gesetze-im-internet.de/hgb/__257.html)

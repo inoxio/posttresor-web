@@ -3,9 +3,9 @@ layout: guide
 ref: einvoice-retention
 lang: en
 permalink: /en/guides/e-invoice-retention
-title: "E-Invoice Retention in Germany: Rules and Archiving | PostTresor"
+title: "E-Invoice Retention in Germany: Rules | PostTresor"
 headline: "Retaining and archiving e-invoices in Germany: what applies since 2025"
-description: "German e-invoices (E-Rechnung) must be kept for 8 years in their original format, unaltered and machine-readable. Requirements under UStG and GoBD with references."
+description: "German e-invoices must be kept for 8 years in their original format, unaltered and machine-readable. Requirements under UStG and GoBD."
 og_type: article
 published: 2026-12-21
 ---
@@ -56,8 +56,6 @@ An invoice dated 15 March 2026 must be kept for eight years. The period starts a
 Most e-invoices arrive by email, and the BMF says an ordinary mailbox is enough for receiving them (UStAE 14.1(5)). That is where the problem starts. The invoice sits as an attachment in a mailbox that can be changed. PostTresor archives your incoming emails automatically, recognises e-invoices in them, checks them and stores them unalterably with a retention lock. We describe the process in [Archiving e-invoices automatically from email](/en/guides/e-invoice-email-archiving).
 
 ## Sources
-
-Checked on 21 December 2026. The references were compared against the following sources.
 
 - BMF circular of 15 Oct 2025 on the introduction of mandatory electronic invoicing (nos. 60, 61, amendments to UStAE sections 14.1, 14.4 and 14b.1): [PDF at bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Steuerarten/Umsatzsteuer/Umsatzsteuer-Anwendungserlass/2025-10-15-einfuehrung-obligatorische-e-rechnung.pdf?__blob=publicationFile&v=5)
 - BMF circular of 14 Jul 2025 (GoBD, 2nd amendment; Rz. 76, 118, 119, 125, 131): [PDF at bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)

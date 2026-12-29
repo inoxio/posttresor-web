@@ -2,7 +2,7 @@
 layout: default
 ref: index
 lang: de
-title: "E-Mail-Archivierung nach GoBD, auch für E-Rechnungen | PostTresor"
+title: "E-Mail-Archivierung nach GoBD, auch E-Rechnung | PostTresor"
 description: "E-Mails und E-Rechnungen (XRechnung, ZUGFeRD) nach GoBD archivieren: revisionssicher, in deutschen Rechenzentren, ohne Hardware. Betrieb und Backup inklusive."
 ---
 

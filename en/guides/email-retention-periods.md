@@ -5,7 +5,7 @@ lang: en
 permalink: /en/guides/email-retention-periods
 title: "Email Retention Periods in Germany | PostTresor"
 headline: "Retention periods for emails: 6, 8 or 10 years?"
-description: "How long emails must be kept in Germany: periods for invoices and business letters, start of the period, suspension and deletion under the GDPR – with references."
+description: "How long emails must be kept in Germany: periods for invoices and business letters, start, suspension and GDPR deletion, with references."
 og_type: article
 published: 2026-12-07
 ---
@@ -58,7 +58,7 @@ PostTresor archives emails and keeps them retrievable for the whole retention pe
 
 ## Sources
 
-Checked on 7 December 2026. The wording was compared against the following sources. The GDPR articles were read on [dsgvo-gesetz.de](https://dsgvo-gesetz.de/); the official version is in the [Official Journal of the EU](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
+The GDPR articles were read on [dsgvo-gesetz.de](https://dsgvo-gesetz.de/); the official version is in the [Official Journal of the EU](https://eur-lex.europa.eu/eli/reg/2016/679/oj).
 
 - [Section 147 AO](https://www.gesetze-im-internet.de/ao_1977/__147.html)
 - [Section 257 HGB](https://www.gesetze-im-internet.de/hgb/__257.html)

@@ -5,7 +5,7 @@ lang: de
 permalink: /ratgeber/gobd-email-archivierung
 title: "GoBD und E-Mail-Archivierung: Anforderungen | PostTresor"
 headline: "GoBD und E-Mail-Archivierung: Das müssen Unternehmen wissen"
-description: "Welche E-Mails die GoBD betreffen und welche Anforderungen an Originalformat, Unveränderbarkeit, Verfahrensdokumentation und Datenzugriff gelten – mit Fundstellen."
+description: "Welche E-Mails die GoBD betreffen und was für Originalformat, Unveränderbarkeit, Verfahrensdokumentation und Datenzugriff gilt, mit Fundstellen."
 og_type: article
 published: 2026-12-07
 ---
@@ -66,8 +66,6 @@ Können aufbewahrungspflichtige Daten und Dokumente wegen unzureichenden Schutze
 Der PostTresor archiviert E-Mails als Software-as-a-Service automatisch und ausschließlich in Rechenzentren auf deutschem Staatsgebiet. Betrieb, Wartung und Backups übernehmen wir. Die Verantwortung für die Ordnungsmäßigkeit des Gesamtverfahrens bleibt nach Rz. 21 beim Unternehmen. Wie sich der PostTresor in Ihre Verfahrensdokumentation einfügt, besprechen wir gern mit Ihnen. Die Preise stehen auf der [Startseite](/#prices).
 
 ## Quellen
-
-Geprüft am 7. Dezember 2026. Die Randziffern wurden im Wortlaut gegen die folgenden Quellen abgeglichen.
 
 - BMF-Schreiben vom 28.11.2019 in der Fassung der Änderungen vom 11.3.2024 und 14.7.2025: [AO-Handbuch, Anhang 33](https://ao.bundesfinanzministerium.de/ao/2026/Anhaenge/BMF-Schreiben-und-gleichlautende-Laendererlasse/Anhang-33/inhalt.html)
 - BMF-Schreiben vom 14.7.2025 (2. Änderung): [Seite auf bundesfinanzministerium.de](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.html) und [PDF](https://www.bundesfinanzministerium.de/Content/DE/Downloads/BMF_Schreiben/Weitere_Steuerthemen/Abgabenordnung/2025-07-14-GoBD-2-aenderung.pdf?__blob=publicationFile&v=4)

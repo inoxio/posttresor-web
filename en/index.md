@@ -2,7 +2,7 @@
 layout: default
 ref: index
 lang: en
-title: "Email Archiving under GoBD, Including E-Invoices | PostTresor"
+title: "Email Archiving under GoBD, Incl. E-Invoices | PostTresor"
 description: "Archive emails and e-invoices (XRechnung, ZUGFeRD) under GoBD: audit-proof, in German data centers, no hardware. Operation and backup included."
 ---
 
